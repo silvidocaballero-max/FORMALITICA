@@ -204,13 +204,17 @@ Abrir la calculadora →](https://compratuformacion.com/herramientas/tradesize-p
 
 **Todavía no hemos publicado ningún análisis de este tipo.**  Estamos revisando las primeras. ¿Conoces alguna que debamos analizar? [Proponer una](https://compratuformacion.com/#contacto)
 
-Artículos · Próximamente
+Artículos
 
-## Ideas claras para *elegir mejor tu formación.*
+## Historias para *aprender con criterio.*
 
-De vez en cuando publicaremos artículos de interés: cómo detectar una formación que no vale lo que cuesta, qué mirar antes de pagar y temas que nos pedís por el formulario.
+De dónde viene lo que hoy se enseña online: el trading y la comunicación.
 
-[Ver artículos](https://compratuformacion.com/articulos/)[Proponer un tema](https://compratuformacion.com/#contacto)
+[Del arroz de Osaka a Wall Street](https://compratuformacion.com/articulos/metodo-wyckoff-historia/): Cómo los comerciantes de arroz de Osaka, Charles Dow y Richard Wyckoff enseñaron a leer lo que piensa el mercado.
+
+[De Filípides a la IA](https://compratuformacion.com/articulos/de-filipides-a-la-ia/): Del mensajero de Maratón a los bots: cómo cada época ha multiplicado nuestras palabras, y qué merece hoy nuestra atención.
+
+[Ver todos los artículos](https://compratuformacion.com/articulos/)
 
 Comparativas · Próximamente
 

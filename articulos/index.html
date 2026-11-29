@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Artículos sobre cursos y formación online | Formalítica</title>
-<meta name="description" content="Artículos de Formalítica para elegir mejor tu formación online: qué mirar antes de pagar, cómo detectar promesas exageradas y temas que nos piden los lectores.">
+<meta name="description" content="Historias para entender de dónde viene lo que hoy se enseña online: el trading y la comunicación.">
 <link rel="canonical" href="https://compratuformacion.com/articulos/">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="index,follow">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Formalítica">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Artículos sobre cursos y formación online | Formalítica">
-<meta property="og:description" content="Artículos de Formalítica para elegir mejor tu formación online: qué mirar antes de pagar, cómo detectar promesas exageradas y temas que nos piden los lectores.">
+<meta property="og:description" content="Historias para entender de dónde viene lo que hoy se enseña online: el trading y la comunicación.">
 <meta property="og:url" content="https://compratuformacion.com/articulos/">
 <meta property="og:image" content="https://compratuformacion.com/og/portada.png">
 <meta property="og:image:width" content="1200">
@@ -471,6 +471,93 @@ a.f-card { text-decoration: none; color: inherit; }
 .more h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .legal-page h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 18px 0 28px; }
+
+/* ---------- Artículos ---------- */
+
+.list-head { display: grid; gap: 14px; max-width: 720px; margin: 22px 0 36px; }
+.list-head h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.list-head p { color: var(--muted); font-size: 1.06rem; }
+.a-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.a-card { display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--surface); text-decoration: none; color: inherit; transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
+.a-card:hover { border-color: var(--gold); box-shadow: 0 0 34px -12px var(--glow); transform: translateY(-3px); }
+.a-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.a-card .body { display: grid; gap: 10px; padding: 20px 22px 22px; align-content: start; }
+.a-card h2 { font-size: clamp(1.45rem, 2.4vw, 1.85rem); }
+.a-card p { color: var(--muted); font-size: .95rem; }
+.a-card .go { font-weight: 700; font-size: .9rem; color: var(--gold); margin-top: 4px; }
+.meta { font: 500 .76rem/1.4 var(--font-mono); color: var(--muted); }
+#lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#lista .a-card:not(.featured) h2 { font-size: clamp(1.3rem, 2vw, 1.55rem); }
+.a-card.featured { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: none; }
+.a-card.featured img { aspect-ratio: auto; height: 100%; border-bottom: 0; border-right: 1px solid var(--line); }
+.a-card.featured .body { align-content: center; padding: clamp(22px, 3vw, 40px); }
+.a-card.featured h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+@media (max-width: 860px) {
+  .a-grid, #lista { grid-template-columns: 1fr; }
+  .a-card.featured { grid-template-columns: 1fr; }
+  .a-card.featured img { aspect-ratio: 16 / 9; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+}
+
+/* Artículo */
+.articulo { max-width: 780px; margin-inline: auto; }
+.art-head { display: grid; gap: 14px; margin: 22px 0 8px; }
+.art-head h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); }
+.art-head .lead { font-size: clamp(1.08rem, 1.6vw, 1.2rem); color: var(--muted); }
+.byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 500 .78rem/1.4 var(--font-mono); color: var(--muted); }
+.byline b { color: var(--ink); font-weight: 500; }
+.articulo figure { margin: 2.2rem 0; }
+.articulo figure img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line); background: var(--bg-2); }
+.articulo figcaption { margin-top: .7rem; font-size: .88rem; color: var(--muted); text-align: center; }
+.articulo figure.art-portada { margin: 26px 0 34px; }
+@media (min-width: 960px) { .articulo figure.art-portada { margin-inline: -80px; } }
+.articulo .art-portada img { border-radius: 20px; box-shadow: 0 30px 80px -40px rgba(0,0,0,.8); }
+.prose { display: grid; gap: 1.15rem; font-size: 1.08rem; line-height: 1.78; color: #D7E0CF; }
+.prose h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--ink); margin-top: 1.6rem; }
+.prose b { color: var(--ink); font-weight: 600; }
+.prose ul, .prose ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .5rem; }
+.prose li::marker { color: var(--gold); }
+.prose .cierre { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--gold-hi); border-left: 2px solid var(--gold); padding: 4px 0 4px 20px; margin-top: .8rem; }
+.prose .riesgo { font-size: .95rem; color: var(--muted); padding: 18px 20px; border: 1px dashed var(--line); border-radius: 14px; }
+.prose .riesgo b { display: block; margin-bottom: 4px; }
+
+
+.more-arts { margin-top: 64px; display: grid; gap: 18px; }
+.more-arts h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.more-arts .a-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.more-arts .a-card h2 { font-size: 1.25rem; }
+.more-arts .a-card .body { padding: 16px 18px 18px; }
+@media (max-width: 860px) { .more-arts .a-grid { grid-template-columns: 1fr; } }
+
+
+.home-arts .a-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:860px){.home-arts .a-grid{grid-template-columns:1fr}}
+.more-arts{padding-block:0}
+.page.arts{background:radial-gradient(900px 480px at 92% 0%, rgba(126,154,88,.2), transparent 70%), var(--bg)}
+
+.nav .wrap{position:relative}
+.nav-links{align-items:center}
+.nav-links .has-menu a{color:var(--ink)}
+@media (max-width:900px){.nav-links{display:flex}.nav-links li:not(.has-menu){display:none}.nav .wrap{gap:10px}.logo{margin-right:auto}}
+.nav-arts summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:500;font-size:.93rem;padding:6px 0;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.nav-arts summary::-webkit-details-marker{display:none}
+.nav-arts summary::after{content:"▾";color:var(--gold)}
+.nav-arts[open] summary,.nav-arts summary:hover{color:var(--gold)}
+@media (max-width:900px){.nav-arts summary{color:var(--ink);font-weight:600;padding:10px 14px;border:1px solid var(--line);border-radius:99px}}
+.nav-arts[open] summary::after{content:"▴"}
+.nav-arts .menu{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(100% + 6px);width:min(320px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:grid;box-shadow:0 24px 60px -20px #000;z-index:20}
+.nav-arts .menu a{display:grid;gap:3px;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25}
+.nav-arts .menu a small{font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.nav-arts .menu a:hover,.nav-arts .menu a[aria-current]{background:rgba(255,210,63,.08);color:var(--gold)}
+.nav-arts .menu a.all{color:var(--gold);border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px}
+@media (max-width:440px){.nav .btn-gold{display:none}}
+@media (min-width:901px){.has-menu{position:relative}.nav-arts .menu{left:-14px;right:auto;top:calc(100% + 14px)}}
+.jp-band{position:relative;margin:18px 0 8px;padding:clamp(28px,6vw,56px) clamp(18px,4vw,40px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0D1810}
+.jp-band::before{content:"";position:absolute;inset:0;background:url(../img/articulos/fondo-seigaiha.svg) center top/1600px auto repeat;opacity:.9}
+.jp-band::after{content:"";position:absolute;inset:0;background:radial-gradient(260px 260px at 88% 18%,rgba(214,69,46,.55),rgba(214,69,46,.18) 55%,transparent 72%),linear-gradient(180deg,rgba(13,24,16,.15),rgba(13,24,16,.88) 78%)}
+.jp-band>*{position:relative;z-index:1}
+.jp-band .art-head{margin:0}
+.jp-band h1{font-size:clamp(2.3rem,6.5vw,3.8rem)}
+.jp-band .lead{color:#D7E0CF}
+.prose .riesgo::before{border:0}
 </style>
 <script type="application/ld+json">
 {
@@ -530,7 +617,7 @@ a.f-card { text-decoration: none; color: inherit; }
         "@id": "https://compratuformacion.com/#website"
       },
       "dateModified": "2026-11-18",
-      "description": "Artículos de Formalítica para elegir mejor tu formación online: qué mirar antes de pagar, cómo detectar promesas exageradas y temas que nos piden los lectores."
+      "description": "Historias para entender de dónde viene lo que hoy se enseña online: el trading y la comunicación."
     },
     {
       "@type": "Blog",
@@ -550,6 +637,7 @@ a.f-card { text-decoration: none; color: inherit; }
 </script>
 </head>
 <body>
+<script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
   <div class="wrap">
@@ -562,7 +650,7 @@ a.f-card { text-decoration: none; color: inherit; }
       Formalítica
     </a>
     <ul class="nav-links">
-      <li><a href="../articulos/">Artículos</a></li>
+      <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../articulos/">Ver todos los artículos →</a></div></details></li>
       <li><a href="../#formaciones" data-goto="mentoria">Mentorías</a></li>
       <li><a href="../#formaciones">Formaciones analizadas</a></li>
       <li><a href="../#comparativas">Comparativas</a></li>
@@ -570,19 +658,22 @@ a.f-card { text-decoration: none; color: inherit; }
     <a class="btn btn-gold" href="../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page legal-page">
+<main class="page arts">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Artículos</li></ol></nav>
-    <h1>Artículos</h1>
-    <p style="color:var(--muted);max-width:62ch;margin:-12px 0 28px">Guías y opiniones para elegir mejor tu formación online. Sin relleno: lo que nos gustaría haber leído antes de pagar un curso.</p>
-    <div class="soon" id="lista-articulos">
-      <div>
-        <span class="eyebrow">Próximamente</span>
-        <h2 style="margin-top:12px">El primer artículo <em>está en camino.</em></h2>
-        <p>Mientras tanto, puedes leer los análisis de las formaciones que ya hemos revisado o proponernos un tema que te interese.</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><a class="btn btn-line" href="../#formaciones">Ver formaciones analizadas</a><a class="btn btn-line" href="../#contacto">Proponer un tema</a></div>
-      </div>
-      <span class="vs" aria-hidden="true"><svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+    <div class="list-head">
+      <h1>Artículos</h1>
+      <p>Historias para entender de dónde viene lo que hoy se enseña online: el trading y la comunicación.</p>
+    </div>
+    <div class="a-grid" id="lista">
+<a class="a-card featured" href="../articulos/metodo-wyckoff-historia/">
+      <img src="../img/articulos/metodo-wyckoff-historia/portada.webp" width="1600" height="900" alt="" loading="lazy">
+      <div class="body"><span class="eyebrow">Historia · Trading</span><h2>Del arroz de Osaka a Wall Street</h2><p>Cómo los comerciantes de arroz de Osaka, Charles Dow y Richard Wyckoff enseñaron a leer lo que piensa el mercado.</p>
+      <span class="meta">6 min de lectura · J. Caballero</span><span class="go">Leer artículo →</span></div></a>
+<a class="a-card" href="../articulos/de-filipides-a-la-ia/">
+      <img src="../img/articulos/de-filipides-a-la-ia/portada.webp" width="1600" height="900" alt="" loading="lazy">
+      <div class="body"><span class="eyebrow">Historia · Comunicación</span><h2>De Filípides a la IA</h2><p>Del mensajero de Maratón a los bots: cómo cada época ha multiplicado nuestras palabras, y qué merece hoy nuestra atención.</p>
+      <span class="meta">6 min de lectura · J. Caballero</span><span class="go">Leer artículo →</span></div></a>
     </div>
   </div>
 </main>

@@ -516,6 +516,41 @@ a.f-card { text-decoration: none; color: inherit; }
 .jump-list a[aria-current="true"] span { color: var(--gold); }
 .page [id] { scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 140px); }
 @media (prefers-reduced-motion: reduce) { .jump summary svg { transition: none; } }
+
+.nav .wrap{position:relative}
+.nav-links{align-items:center}
+.nav-links .has-menu a{color:var(--ink)}
+@media (max-width:900px){.nav-links{display:flex}.nav-links li:not(.has-menu){display:none}.nav .wrap{gap:10px}.logo{margin-right:auto}}
+.nav-arts summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:500;font-size:.93rem;padding:6px 0;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.nav-arts summary::-webkit-details-marker{display:none}
+.nav-arts summary::after{content:"▾";color:var(--gold)}
+.nav-arts[open] summary,.nav-arts summary:hover{color:var(--gold)}
+@media (max-width:900px){.nav-arts summary{color:var(--ink);font-weight:600;padding:10px 14px;border:1px solid var(--line);border-radius:99px}}
+.nav-arts[open] summary::after{content:"▴"}
+.nav-arts .menu{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(100% + 6px);width:min(320px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:grid;box-shadow:0 24px 60px -20px #000;z-index:20}
+.nav-arts .menu a{display:grid;gap:3px;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25}
+.nav-arts .menu a small{font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.nav-arts .menu a:hover,.nav-arts .menu a[aria-current]{background:rgba(255,210,63,.08);color:var(--gold)}
+.nav-arts .menu a.all{color:var(--gold);border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px}
+@media (max-width:440px){.nav .btn-gold{display:none}}
+@media (min-width:901px){.has-menu{position:relative}.nav-arts .menu{left:-14px;right:auto;top:calc(100% + 14px)}}
+.jp-band{position:relative;margin:18px 0 8px;padding:clamp(28px,6vw,56px) clamp(18px,4vw,40px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0D1810}
+.jp-band::before{content:"";position:absolute;inset:0;background:url(../img/articulos/fondo-seigaiha.svg) center top/1600px auto repeat;opacity:.9}
+.jp-band::after{content:"";position:absolute;inset:0;background:radial-gradient(260px 260px at 88% 18%,rgba(214,69,46,.55),rgba(214,69,46,.18) 55%,transparent 72%),linear-gradient(180deg,rgba(13,24,16,.15),rgba(13,24,16,.88) 78%)}
+.jp-band>*{position:relative;z-index:1}
+.jp-band .art-head{margin:0}
+.jp-band h1{font-size:clamp(2.3rem,6.5vw,3.8rem)}
+.jp-band .lead{color:#D7E0CF}
+.prose .riesgo::before{border:0}
+
+.rel{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:14px;border-radius:18px;border:1px solid rgba(255,210,63,.5);background:linear-gradient(180deg,rgba(255,210,63,.07),transparent 70%),var(--surface);text-decoration:none;color:inherit;box-shadow:0 0 34px -18px var(--glow);transition:border-color .2s ease,box-shadow .2s ease}
+.rel:hover{border-color:var(--gold);box-shadow:0 0 34px -10px var(--glow)}
+.rel img{width:120px;height:80px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+.rel .k{font:500 .7rem/1.3 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.rel b{display:block;font:500 1.25rem/1.2 var(--font-display);color:var(--ink);margin:4px 0}
+.rel span.t{font-size:.9rem;color:var(--muted)}
+.rel .go{display:block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--gold)}
+@media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
 </style>
 <script type="application/ld+json">
 {
@@ -713,6 +748,7 @@ a.f-card { text-decoration: none; color: inherit; }
 </script>
 </head>
 <body>
+<script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
   <div class="wrap">
@@ -725,7 +761,7 @@ a.f-card { text-decoration: none; color: inherit; }
       Formalítica
     </a>
     <ul class="nav-links">
-      <li><a href="../../articulos/">Artículos</a></li>
+      <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
       <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
       <li><a href="../../#formaciones">Formaciones analizadas</a></li>
       <li><a href="../../#comparativas">Comparativas</a></li>
@@ -781,6 +817,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <div class="p-card price-card"><span class="p-label">Precio y garantía</span><span class="price">108,90 €</span><p style="font-size:.9rem;color:var(--muted)">Precio que muestra la ficha de la plataforma. En su canal de YouTube el autor anuncia un <b style="color:var(--ink)">50 % de descuento con el código MIKEL</b>: introdúcelo en la página de pago y comprueba allí el importe final antes de confirmar.</p><div class="guarantee"><b>15d</b><span>15 días de garantía según la ficha de la plataforma (la página de ventas habla de 7). Te devuelven el dinero sin preguntas.</span></div></div>
       </div>
       <div class="p-card temario" id="temario"><div class="videos-head"><h4>Temario completo</h4><span class="vtag">6 secciones · 33 lecciones de unos 10 min · según la página de ventas</span></div><p style="font-size:.92rem;color:var(--muted)">Progresión: fundamentos → estructura → Wyckoff → volumen → contexto → estrategias.</p><div class="tm"><details class="tm-sec" open><summary><span class="tm-n">1</span><span>Fundamentos del mercado y mentalidad</span><small>5 lecciones</small></summary><ol><li value="1">Bienvenida y estructura del curso</li><li value="2">Cómo se mueve realmente el precio de Bitcoin</li><li value="3">Por qué los indicadores no funcionan sin contexto</li><li value="4">Quiénes son las manos fuertes y por qué controlan el mercado</li><li value="5">Mentalidad del trader profesional vs trader minorista</li></ol></details><details class="tm-sec"><summary><span class="tm-n">2</span><span>Soportes, resistencias y estructura</span><small>6 lecciones</small></summary><ol><li value="6">Qué es un soporte y una resistencia real</li><li value="7">Líneas vs zonas: cómo trazar niveles correctamente</li><li value="8">Soportes y resistencias en diferentes temporalidades</li><li value="9">Zonas institucionales y áreas de interés profesional</li><li value="10">Errores comunes al identificar niveles</li><li value="11">Ejemplos prácticos de soportes y resistencias</li></ol></details><details class="tm-sec"><summary><span class="tm-n">3</span><span>Wyckoff y fases del mercado</span><small>6 lecciones</small></summary><ol><li value="12">La lógica de Wyckoff explicada de forma simple</li><li value="13">Fases del mercado: acumulación, markup, distribución, markdown</li><li value="14">Eventos clave de Wyckoff que debes conocer</li><li value="15">Cómo identificar la fase actual</li><li value="16">Casos reales de Wyckoff en gráficos históricos</li><li value="17">Cómo cambia el escenario según la fase del mercado</li></ol></details><details class="tm-sec"><summary><span class="tm-n">4</span><span>Volumen y VSA (Volume Spread Analysis)</span><small>6 lecciones</small></summary><ol><li value="18">Qué información aporta realmente el volumen</li><li value="19">Volumen bajo y volumen alto: interpretación correcta</li><li value="20">Clímax de volumen y absorción institucional</li><li value="21">Volumen en rupturas de soporte y resistencia</li><li value="22">Señales de fortaleza y debilidad (VSA aplicado)</li><li value="23">Ejemplos prácticos de volumen en Bitcoin</li></ol></details><details class="tm-sec"><summary><span class="tm-n">5</span><span>Manos fuertes y contexto del mercado</span><small>5 lecciones</small></summary><ol><li value="24">Cómo confirmar si hay manos fuertes en el mercado</li><li value="25">Escenarios cuando las manos fuertes están acumulando</li><li value="26">Escenarios cuando las manos fuertes están distribuyendo</li><li value="27">Falsas rupturas y trampas al trader minorista</li><li value="28">Cómo invalidar escenarios y adaptarse al mercado</li></ol></details><details class="tm-sec"><summary><span class="tm-n">6</span><span>Estrategias operativas completas</span><small>5 lecciones</small></summary><ol><li value="29">Estrategia con manos fuertes presentes (mercado fuerte)</li><li value="30">Estrategias en rangos y rupturas confirmadas</li><li value="31">Estrategia sin manos fuertes: mercado débil o lateral</li><li value="32">Estrategias cuando hay manos fuertes y hay un markup</li><li value="33">Estrategias cuando existen manos fuertes y hay un markdown</li></ol></details></div></div>
+      <a class="rel" href="../../articulos/metodo-wyckoff-historia/"><img src="../../img/articulos/metodo-wyckoff-historia/portada.webp" alt="" loading="lazy"><span><span class="k">Artículo relacionado</span><b>Del arroz de Osaka a Wall Street</b><span class="t">La historia de las velas japonesas y del método Wyckoff que enseña este curso.</span><span class="go">Leer el artículo →</span></span></a>
       <div class="risk"><b class="ri">!</b><span><b style="color:var(--ink)">Aviso de riesgo.</b> El trading, y más con criptomonedas y apalancamiento, conlleva un riesgo alto de perder dinero. Esta ficha analiza una formación, no es asesoramiento financiero. Practica en demo y no arriesgues dinero que no puedas permitirte perder.</span></div>
     </div>
     <div class="checks" id="puntos">

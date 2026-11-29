@@ -15,6 +15,11 @@ Cada página tiene una versión en Markdown: añade `index.md` a su dirección (
 - [Insta Leads de Alex Just: opiniones y análisis](https://compratuformacion.com/formaciones/insta-leads-opiniones/): herramienta de captación de clientes en Instagram, 1.408,44 € en un pago. Nota: 14/20 puntos, recomendable con reservas. Revisado en noviembre de 2026.
 - [El Método Mikel Vázquez (trading Wyckoff y VSA): opiniones y análisis](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/): curso de trading con metodología Wyckoff y VSA, 108,90 €. Análisis en curso: todavía faltan puntos por verificar.
 
+## Artículos
+
+- [Del arroz de Osaka a Wall Street](https://compratuformacion.com/articulos/metodo-wyckoff-historia/): historia de las velas japonesas, Charles Dow y el método Wyckoff (acumulación y distribución). Divulgativo, no es recomendación de inversión.
+- [De Filípides a la IA](https://compratuformacion.com/articulos/de-filipides-a-la-ia/): cómo cada época ha multiplicado nuestras palabras, del mensajero de Maratón a la imprenta, las redes sociales y la IA.
+
 ## Herramientas
 
 - [TradeSize Pro, calculadora de tamaño de posición](https://compratuformacion.com/herramientas/tradesize-pro/): calculadora gratuita de lotes o contratos según capital, riesgo y Stop Loss, para Forex y futuros.

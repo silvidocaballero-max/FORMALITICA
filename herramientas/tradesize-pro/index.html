@@ -585,6 +585,41 @@ a.f-card { text-decoration: none; color: inherit; }
 .ts-how h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
 .ts-how .pc3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 @media (max-width: 860px) { .ts-how .pc3 { grid-template-columns: 1fr; } }
+
+.nav .wrap{position:relative}
+.nav-links{align-items:center}
+.nav-links .has-menu a{color:var(--ink)}
+@media (max-width:900px){.nav-links{display:flex}.nav-links li:not(.has-menu){display:none}.nav .wrap{gap:10px}.logo{margin-right:auto}}
+.nav-arts summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:500;font-size:.93rem;padding:6px 0;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.nav-arts summary::-webkit-details-marker{display:none}
+.nav-arts summary::after{content:"▾";color:var(--gold)}
+.nav-arts[open] summary,.nav-arts summary:hover{color:var(--gold)}
+@media (max-width:900px){.nav-arts summary{color:var(--ink);font-weight:600;padding:10px 14px;border:1px solid var(--line);border-radius:99px}}
+.nav-arts[open] summary::after{content:"▴"}
+.nav-arts .menu{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(100% + 6px);width:min(320px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:grid;box-shadow:0 24px 60px -20px #000;z-index:20}
+.nav-arts .menu a{display:grid;gap:3px;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25}
+.nav-arts .menu a small{font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.nav-arts .menu a:hover,.nav-arts .menu a[aria-current]{background:rgba(255,210,63,.08);color:var(--gold)}
+.nav-arts .menu a.all{color:var(--gold);border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px}
+@media (max-width:440px){.nav .btn-gold{display:none}}
+@media (min-width:901px){.has-menu{position:relative}.nav-arts .menu{left:-14px;right:auto;top:calc(100% + 14px)}}
+.jp-band{position:relative;margin:18px 0 8px;padding:clamp(28px,6vw,56px) clamp(18px,4vw,40px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0D1810}
+.jp-band::before{content:"";position:absolute;inset:0;background:url(../img/articulos/fondo-seigaiha.svg) center top/1600px auto repeat;opacity:.9}
+.jp-band::after{content:"";position:absolute;inset:0;background:radial-gradient(260px 260px at 88% 18%,rgba(214,69,46,.55),rgba(214,69,46,.18) 55%,transparent 72%),linear-gradient(180deg,rgba(13,24,16,.15),rgba(13,24,16,.88) 78%)}
+.jp-band>*{position:relative;z-index:1}
+.jp-band .art-head{margin:0}
+.jp-band h1{font-size:clamp(2.3rem,6.5vw,3.8rem)}
+.jp-band .lead{color:#D7E0CF}
+.prose .riesgo::before{border:0}
+
+.rel{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:14px;border-radius:18px;border:1px solid rgba(255,210,63,.5);background:linear-gradient(180deg,rgba(255,210,63,.07),transparent 70%),var(--surface);text-decoration:none;color:inherit;box-shadow:0 0 34px -18px var(--glow);transition:border-color .2s ease,box-shadow .2s ease}
+.rel:hover{border-color:var(--gold);box-shadow:0 0 34px -10px var(--glow)}
+.rel img{width:120px;height:80px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+.rel .k{font:500 .7rem/1.3 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.rel b{display:block;font:500 1.25rem/1.2 var(--font-display);color:var(--ink);margin:4px 0}
+.rel span.t{font-size:.9rem;color:var(--muted)}
+.rel .go{display:block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--gold)}
+@media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
 </style>
 <script type="application/ld+json">
 {
@@ -613,6 +648,7 @@ a.f-card { text-decoration: none; color: inherit; }
 </script>
 </head>
 <body>
+<script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
   <div class="wrap">
@@ -625,7 +661,7 @@ a.f-card { text-decoration: none; color: inherit; }
       Formalítica
     </a>
     <ul class="nav-links">
-      <li><a href="../../articulos/">Artículos</a></li>
+      <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
       <li><a href="../../#formaciones">Mentorías</a></li>
       <li><a href="../../#formaciones">Formaciones analizadas</a></li>
       <li><a href="../../#comparativas">Comparativas</a></li>
