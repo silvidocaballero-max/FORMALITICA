@@ -9,12 +9,8 @@ lang: es
 
 # Artículos
 
-Guías y opiniones para elegir mejor tu formación online. Sin relleno: lo que nos gustaría haber leído antes de pagar un curso.
+Historias para entender de dónde viene lo que hoy se enseña online: el trading y la comunicación.
 
-Próximamente
+[Del arroz de Osaka a Wall Street](https://compratuformacion.com/articulos/metodo-wyckoff-historia/): Cómo los comerciantes de arroz de Osaka, Charles Dow y Richard Wyckoff enseñaron a leer lo que piensa el mercado.
 
-## El primer artículo *está en camino.*
-
-Mientras tanto, puedes leer los análisis de las formaciones que ya hemos revisado o proponernos un tema que te interese.
-
-[Ver formaciones analizadas](https://compratuformacion.com/#formaciones)[Proponer un tema](https://compratuformacion.com/#contacto)
+[De Filípides a la IA](https://compratuformacion.com/articulos/de-filipides-a-la-ia/): Del mensajero de Maratón a los bots: cómo cada época ha multiplicado nuestras palabras, y qué merece hoy nuestra atención.

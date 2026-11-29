@@ -9,7 +9,7 @@ La publica GitHub Pages desde la rama `main`, carpeta raíz. Cada cambio que se 
 | Ruta | Contenido |
 | --- | --- |
 | `index.html` | Portada |
-| `articulos/` | Artículos (no indexable hasta publicar el primero) |
+| `articulos/<nombre>/` | Artículos; sus imágenes van en `img/articulos/<nombre>/` y la de redes en `og/articulos/` |
 | `formaciones/<nombre>-opiniones/` | Una ficha por formación |
 | `herramientas/tradesize-pro/` | Calculadora TradeSize Pro |
 | `legal/` | Información legal |
