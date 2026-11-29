@@ -39,16 +39,6 @@ Análisis en curso](https://compratuformacion.com/formaciones/metodo-mikel-vazqu
 
 Curso
 
-Tiendas online
-
-### CashFlip Academy
-
-Curso · Reventa online · 1.497 €
-Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/cashflip-academy-opiniones/)
-
-Curso
-
 Idiomas
 
 ### Inglés para el trabajo
@@ -201,16 +191,6 @@ Mikel Vázquez · 6 secciones · 33 lecciones · 108,90 € · 50 % con el códi
 
 ✕ Falla en 1 punto clave · 13 pendientes
 Ver análisis completo →](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/)
-[E-commerce · Reventa online Curso
-
-### CashFlip Academy
-
-Elena Ebro · curso online · 1.497 € · 15 días de garantía
-
-**4** /8 verificados  Análisis en curso
-
-✕ Falla en 2 puntos clave · 12 pendientes
-Ver análisis completo →](https://compratuformacion.com/formaciones/cashflip-academy-opiniones/)
 [Trading · Gestión del riesgo Herramienta
 
 ### TradeSize Pro

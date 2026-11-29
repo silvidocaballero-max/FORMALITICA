@@ -10,8 +10,7 @@
     { id: "master-en-cursos-online", nombre: "Máster en Cursos Online", autor: "Marcelo Rodríguez", tema: "crear y vender cursos online", precio: "227 US$", nota: "16/20", veredicto: "Recomendable con reservas" },
     { id: "cake-designer", nombre: "Cake Designer (Diseñador de Pasteles)", autor: "Manuel Guerrero", tema: "repostería y diseño de tartas", precio: "228,69 €", nota: "15/19", veredicto: "Recomendable con reservas" },
     { id: "insta-leads", nombre: "Insta Leads", autor: "Alex Just", tema: "captación de clientes en Instagram", precio: "1.408,44 €", nota: "14/20", veredicto: "Recomendable con reservas" },
-    { id: "metodo-mikel-vazquez", nombre: "El Método Mikel Vázquez", autor: "Mikel Vázquez", tema: "trading Wyckoff y VSA", precio: "108,90 €", nota: "en curso", veredicto: "Análisis en curso" },
-    { id: "cashflip-academy", nombre: "CashFlip Academy", autor: "Elena Ebro", tema: "tiendas online y reventa por internet", precio: "1.497 €", nota: "en curso", veredicto: "Análisis en curso" }
+    { id: "metodo-mikel-vazquez", nombre: "El Método Mikel Vázquez", autor: "Mikel Vázquez", tema: "trading Wyckoff y VSA", precio: "108,90 €", nota: "en curso", veredicto: "Análisis en curso" }
   ];
   FORMACIONES.forEach(function (f) {
     f.url = BASE + "/formaciones/" + f.id + "-opiniones/";
