@@ -543,6 +543,7 @@ a.f-card { text-decoration: none; color: inherit; }
 .nav-arts[open] summary,.nav-arts summary:hover{color:var(--gold)}
 @media (max-width:900px){.nav-arts summary{color:var(--ink);font-weight:600;padding:10px 14px;border:1px solid var(--line);border-radius:99px}}
 .nav-arts[open] summary::after{content:"▴"}
+.nav-forms .menu{max-height:min(70vh,460px);overflow:auto}@media (max-width:440px){.nav-links{gap:6px}.nav-arts summary{padding:8px 11px;font-size:.86rem}.logo{font-size:1.05rem}}
 .nav-arts .menu{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(100% + 6px);width:min(320px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:grid;box-shadow:0 24px 60px -20px #000;z-index:20}
 .nav-arts .menu a{display:grid;gap:3px;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25}
 .nav-arts .menu a small{font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
@@ -584,9 +585,10 @@ a.f-card { text-decoration: none; color: inherit; }
       Formalítica
     </a>
     <ul class="nav-links">
+      <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../../formaciones/master-en-cursos-online-opiniones/"><small>Crear cursos online · 16/20</small>Máster en Cursos Online</a><a href="../../formaciones/insta-leads-opiniones/"><small>Marketing en Instagram · 14/20</small>Insta Leads</a><a href="../../formaciones/cake-designer-opiniones/"><small>Repostería · 15/19</small>Cake Designer</a><a href="../../formaciones/metodo-mikel-vazquez-opiniones/"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</a><a href="../../formaciones/fashion-lab-business-opiniones/"><small>Moda · Análisis en curso</small>Fashion Lab Business</a><a class="all" href="../../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/" aria-current="page"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
       <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
-      <li><a href="../../#formaciones">Formaciones analizadas</a></li>
+      
       <li><a href="../../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../../#formaciones">Explorar</a>
