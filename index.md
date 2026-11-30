@@ -35,17 +35,15 @@ Trading
 
 Curso · Wyckoff y VSA · Bitcoin
 Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/)
+Análisis en curso](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/)[Curso
 
-Curso
+Moda
 
-Tiendas online
+### Fashion Lab Business
 
-### CashFlip Academy
-
-Curso · Reventa online · 1.497 €
+Curso · Crear una marca · 1.997 €
 Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/cashflip-academy-opiniones/)
+Análisis en curso](https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/)
 
 Curso
 
@@ -201,16 +199,16 @@ Mikel Vázquez · 6 secciones · 33 lecciones · 108,90 € · 50 % con el códi
 
 ✕ Falla en 1 punto clave · 13 pendientes
 Ver análisis completo →](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/)
-[E-commerce · Reventa online Curso
+[Moda · Crear una marca Curso
 
-### CashFlip Academy
+### Fashion Lab Business
 
-Elena Ebro · curso online · 1.497 € · 15 días de garantía
+Tamara Press · 49 lecciones · 1.997 € · 15 días de garantía
 
-**4** /8 verificados  Análisis en curso
+**13** /15 verificados  Análisis en curso
 
-✕ Falla en 2 puntos clave · 12 pendientes
-Ver análisis completo →](https://compratuformacion.com/formaciones/cashflip-academy-opiniones/)
+✕ Falla en 1 punto clave · 5 pendientes
+Ver análisis completo →](https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/)
 [Trading · Gestión del riesgo Herramienta
 
 ### TradeSize Pro
