@@ -1,100 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
-/* ---------- Artículos ---------- */
-
-.list-head { display: grid; gap: 14px; max-width: 720px; margin: 22px 0 36px; }
-.list-head h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
-.list-head p { color: var(--muted); font-size: 1.06rem; }
-.a-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
-.a-card { display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--surface); text-decoration: none; color: inherit; transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
-.a-card:hover { border-color: var(--gold); box-shadow: 0 0 34px -12px var(--glow); transform: translateY(-3px); }
-.a-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
-.a-card .body { display: grid; gap: 10px; padding: 20px 22px 22px; align-content: start; }
-.a-card h2 { font-size: clamp(1.45rem, 2.4vw, 1.85rem); }
-.a-card p { color: var(--muted); font-size: .95rem; }
-.a-card .go { font-weight: 700; font-size: .9rem; color: var(--gold); margin-top: 4px; }
-.meta { font: 500 .76rem/1.4 var(--font-mono); color: var(--muted); }
-#lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-#lista .a-card:not(.featured) h2 { font-size: clamp(1.3rem, 2vw, 1.55rem); }
-.a-card.featured { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: none; }
-.a-card.featured img { aspect-ratio: auto; height: 100%; border-bottom: 0; border-right: 1px solid var(--line); }
-.a-card.featured .body { align-content: center; padding: clamp(22px, 3vw, 40px); }
-.a-card.featured h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
-@media (max-width: 860px) {
-  .a-grid, #lista { grid-template-columns: 1fr; }
-  .a-card.featured { grid-template-columns: 1fr; }
-  .a-card.featured img { aspect-ratio: 16 / 9; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
-}
-
-/* Artículo */
-.articulo { max-width: 780px; margin-inline: auto; }
-.art-head { display: grid; gap: 14px; margin: 22px 0 8px; }
-.art-head h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); }
-.art-head .lead { font-size: clamp(1.08rem, 1.6vw, 1.2rem); color: var(--muted); }
-.byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 500 .78rem/1.4 var(--font-mono); color: var(--muted); }
-.byline b { color: var(--ink); font-weight: 500; }
-.articulo figure { margin: 2.2rem 0; }
-.articulo figure img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line); background: var(--bg-2); }
-.articulo figcaption { margin-top: .7rem; font-size: .88rem; color: var(--muted); text-align: center; }
-.articulo figure.art-portada { margin: 26px 0 34px; }
-@media (min-width: 960px) { .articulo figure.art-portada { margin-inline: -80px; } }
-.articulo .art-portada img { border-radius: 20px; box-shadow: 0 30px 80px -40px rgba(0,0,0,.8); }
-.prose { display: grid; gap: 1.15rem; font-size: 1.08rem; line-height: 1.78; color: #D7E0CF; }
-.prose h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--ink); margin-top: 1.6rem; }
-.prose b { color: var(--ink); font-weight: 600; }
-.prose ul, .prose ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .5rem; }
-.prose li::marker { color: var(--gold); }
-.prose .cierre { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--gold-hi); border-left: 2px solid var(--gold); padding: 4px 0 4px 20px; margin-top: .8rem; }
-.prose .riesgo { font-size: .95rem; color: var(--muted); padding: 18px 20px; border: 1px dashed var(--line); border-radius: 14px; }
-.prose .riesgo b { display: block; margin-bottom: 4px; }
-
-
-.more-arts { margin-top: 64px; display: grid; gap: 18px; }
-.more-arts h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
-.more-arts .a-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.more-arts .a-card h2 { font-size: 1.25rem; }
-.more-arts .a-card .body { padding: 16px 18px 18px; }
-@media (max-width: 860px) { .more-arts .a-grid { grid-template-columns: 1fr; } }
-
-
-.home-arts .a-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:860px){.home-arts .a-grid{grid-template-columns:1fr}}
-.more-arts{padding-block:0}
-.page.arts{background:radial-gradient(900px 480px at 92% 0%, rgba(126,154,88,.2), transparent 70%), var(--bg)}
-.nav .wrap{position:relative}
-.nav-links{align-items:center}
-.nav-links .has-menu a{color:var(--ink)}
-@media (max-width:900px){.nav-links{display:flex}.nav-links li:not(.has-menu){display:none}.nav .wrap{gap:10px}.logo{margin-right:auto}}
-.nav-arts summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:500;font-size:.93rem;padding:6px 0;display:flex;gap:6px;align-items:center;white-space:nowrap}
-.nav-arts summary::-webkit-details-marker{display:none}
-.nav-arts summary::after{content:"▾";color:var(--gold)}
-.nav-arts[open] summary,.nav-arts summary:hover{color:var(--gold)}
-@media (max-width:900px){.nav-arts summary{color:var(--ink);font-weight:600;padding:10px 14px;border:1px solid var(--line);border-radius:99px}}
-.nav-arts[open] summary::after{content:"▴"}
-.nav-arts .menu{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(100% + 6px);width:min(320px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:grid;box-shadow:0 24px 60px -20px #000;z-index:20}
-.nav-arts .menu a{display:grid;gap:3px;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25}
-.nav-arts .menu a small{font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
-.nav-arts .menu a:hover,.nav-arts .menu a[aria-current]{background:rgba(255,210,63,.08);color:var(--gold)}
-.nav-arts .menu a.all{color:var(--gold);border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px}
-@media (max-width:440px){.nav .btn-gold{display:none}}
-@media (min-width:901px){.has-menu{position:relative}.nav-arts .menu{left:-14px;right:auto;top:calc(100% + 14px)}}
-.jp-band{position:relative;margin:18px 0 8px;padding:clamp(28px,6vw,56px) clamp(18px,4vw,40px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0D1810}
-.jp-band::before{content:"";position:absolute;inset:0;background:url(img/articulos/fondo-seigaiha.svg) center top/1600px auto repeat;opacity:.9}
-.jp-band::after{content:"";position:absolute;inset:0;background:radial-gradient(260px 260px at 88% 18%,rgba(214,69,46,.55),rgba(214,69,46,.18) 55%,transparent 72%),linear-gradient(180deg,rgba(13,24,16,.15),rgba(13,24,16,.88) 78%)}
-.jp-band>*{position:relative;z-index:1}
-.jp-band .art-head{margin:0}
-.jp-band h1{font-size:clamp(2.3rem,6.5vw,3.8rem)}
-.jp-band .lead{color:#D7E0CF}
-.prose .riesgo::before{border:0}
-
-.rel{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:14px;border-radius:18px;border:1px solid rgba(255,210,63,.5);background:linear-gradient(180deg,rgba(255,210,63,.07),transparent 70%),var(--surface);text-decoration:none;color:inherit;box-shadow:0 0 34px -18px var(--glow);transition:border-color .2s ease,box-shadow .2s ease}
-.rel:hover{border-color:var(--gold);box-shadow:0 0 34px -10px var(--glow)}
-.rel img{width:120px;height:80px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
-.rel .k{font:500 .7rem/1.3 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
-.rel b{display:block;font:500 1.25rem/1.2 var(--font-display);color:var(--ink);margin:4px 0}
-.rel span.t{font-size:.9rem;color:var(--muted)}
-.rel .go{display:block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--gold)}
-@media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
-</style></head><body>
-<script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <!doctype html>
 <html lang="es">
 <head>
@@ -816,6 +719,40 @@ a.f-card { text-decoration: none; color: inherit; }
               "@id": "https://compratuformacion.com/#organization"
             }
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Review",
+            "@id": "https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/#review",
+            "url": "https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/",
+            "name": "Fashion Lab Business: opiniones y análisis",
+            "itemReviewed": {
+              "@type": "Course",
+              "name": "Fashion Lab Business",
+              "description": "Curso online para crear y gestionar una marca de moda propia.",
+              "inLanguage": "es",
+              "provider": {
+                "@type": "Person",
+                "name": "Tamara Press"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "1997.00",
+                "priceCurrency": "EUR",
+                "category": "Paid"
+              }
+            },
+            "inLanguage": "es",
+            "author": {
+              "@type": "Person",
+              "name": "J. Caballero"
+            },
+            "publisher": {
+              "@id": "https://compratuformacion.com/#organization"
+            }
+          }
         }
       ]
     },
@@ -840,6 +777,113 @@ a.f-card { text-decoration: none; color: inherit; }
   ]
 }
 </script>
+<style>
+/* ---------- Artículos ---------- */
+
+.list-head { display: grid; gap: 14px; max-width: 720px; margin: 22px 0 36px; }
+.list-head h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.list-head p { color: var(--muted); font-size: 1.06rem; }
+.a-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.a-card { display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--surface); text-decoration: none; color: inherit; transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
+.a-card:hover { border-color: var(--gold); box-shadow: 0 0 34px -12px var(--glow); transform: translateY(-3px); }
+.a-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.a-card .body { display: grid; gap: 10px; padding: 20px 22px 22px; align-content: start; }
+.a-card h2 { font-size: clamp(1.45rem, 2.4vw, 1.85rem); }
+.a-card p { color: var(--muted); font-size: .95rem; }
+.a-card .go { font-weight: 700; font-size: .9rem; color: var(--gold); margin-top: 4px; }
+.meta { font: 500 .76rem/1.4 var(--font-mono); color: var(--muted); }
+#lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#lista .a-card:not(.featured) h2 { font-size: clamp(1.3rem, 2vw, 1.55rem); }
+.a-card.featured { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: none; }
+.a-card.featured img { aspect-ratio: auto; height: 100%; border-bottom: 0; border-right: 1px solid var(--line); }
+.a-card.featured .body { align-content: center; padding: clamp(22px, 3vw, 40px); }
+.a-card.featured h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+@media (max-width: 860px) {
+  .a-grid, #lista { grid-template-columns: 1fr; }
+  .a-card.featured { grid-template-columns: 1fr; }
+  .a-card.featured img { aspect-ratio: 16 / 9; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+}
+
+/* Artículo */
+.articulo { max-width: 780px; margin-inline: auto; }
+.art-head { display: grid; gap: 14px; margin: 22px 0 8px; }
+.art-head h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); }
+.art-head .lead { font-size: clamp(1.08rem, 1.6vw, 1.2rem); color: var(--muted); }
+.byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 500 .78rem/1.4 var(--font-mono); color: var(--muted); }
+.byline b { color: var(--ink); font-weight: 500; }
+.articulo figure { margin: 2.2rem 0; }
+.articulo figure img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line); background: var(--bg-2); }
+.articulo figcaption { margin-top: .7rem; font-size: .88rem; color: var(--muted); text-align: center; }
+.articulo figure.art-portada { margin: 26px 0 34px; }
+@media (min-width: 960px) { .articulo figure.art-portada { margin-inline: -80px; } }
+.articulo .art-portada img { border-radius: 20px; box-shadow: 0 30px 80px -40px rgba(0,0,0,.8); }
+.prose { display: grid; gap: 1.15rem; font-size: 1.08rem; line-height: 1.78; color: #D7E0CF; }
+.prose h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--ink); margin-top: 1.6rem; }
+.prose b { color: var(--ink); font-weight: 600; }
+.prose ul, .prose ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .5rem; }
+.prose li::marker { color: var(--gold); }
+.prose .cierre { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--gold-hi); border-left: 2px solid var(--gold); padding: 4px 0 4px 20px; margin-top: .8rem; }
+.prose .riesgo { font-size: .95rem; color: var(--muted); padding: 18px 20px; border: 1px dashed var(--line); border-radius: 14px; }
+.prose .riesgo b { display: block; margin-bottom: 4px; }
+
+
+.more-arts { margin-top: 64px; display: grid; gap: 18px; }
+.more-arts h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.more-arts .a-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.more-arts .a-card h2 { font-size: 1.25rem; }
+.more-arts .a-card .body { padding: 16px 18px 18px; }
+@media (max-width: 860px) { .more-arts .a-grid { grid-template-columns: 1fr; } }
+
+
+.home-arts .a-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:860px){.home-arts .a-grid{grid-template-columns:1fr}}
+.more-arts{padding-block:0}
+.page.arts{background:radial-gradient(900px 480px at 92% 0%, rgba(126,154,88,.2), transparent 70%), var(--bg)}
+.nav .wrap{position:relative}
+.nav-links{align-items:center}
+.nav-links .has-menu a{color:var(--ink)}
+@media (max-width:900px){.nav-links{display:flex}.nav-links li:not(.has-menu){display:none}.nav .wrap{gap:10px}.logo{margin-right:auto}}
+.nav-arts summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:500;font-size:.93rem;padding:6px 0;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.nav-arts summary::-webkit-details-marker{display:none}
+.nav-arts summary::after{content:"▾";color:var(--gold)}
+.nav-arts[open] summary,.nav-arts summary:hover{color:var(--gold)}
+@media (max-width:900px){.nav-arts summary{color:var(--ink);font-weight:600;padding:10px 14px;border:1px solid var(--line);border-radius:99px}}
+.nav-arts[open] summary::after{content:"▴"}
+/*nf*/.nav-forms .menu a:not(.all){display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);border-radius:0}.nav-forms .menu a:not(.all):first-child{border-top:0}.nav-forms .menu a .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:600 .78rem/1 var(--font-mono);color:var(--gold);border:1px solid rgba(255,210,63,.45)}.nav-forms .menu a .t{display:flex;flex-direction:column;gap:3px;min-width:0}.nav-forms .menu{max-height:min(70vh,460px);overflow:auto}@media (max-width:440px){.nav-links{gap:6px}.nav-arts summary{padding:8px 11px;font-size:.86rem}.logo{font-size:1.05rem}}
+.nav-arts .menu{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(100% + 6px);width:min(320px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:grid;box-shadow:0 24px 60px -20px #000;z-index:20}
+.nav-arts .menu a{display:grid;gap:3px;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25}
+.nav-arts .menu a small{font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.nav-arts .menu a:hover,.nav-arts .menu a[aria-current]{background:rgba(255,210,63,.08);color:var(--gold)}
+.nav-arts .menu a.all{color:var(--gold);border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px}
+@media (max-width:440px){.nav .btn-gold{display:none}}
+@media (min-width:901px){.has-menu{position:relative}.nav-arts .menu{left:-14px;right:auto;top:calc(100% + 14px)}}
+.jp-band{position:relative;margin:18px 0 8px;padding:clamp(28px,6vw,56px) clamp(18px,4vw,40px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0D1810}
+.jp-band::before{content:"";position:absolute;inset:0;background:url(img/articulos/fondo-seigaiha.svg) center top/1600px auto repeat;opacity:.9}
+.jp-band::after{content:"";position:absolute;inset:0;background:radial-gradient(260px 260px at 88% 18%,rgba(214,69,46,.55),rgba(214,69,46,.18) 55%,transparent 72%),linear-gradient(180deg,rgba(13,24,16,.15),rgba(13,24,16,.88) 78%)}
+.jp-band>*{position:relative;z-index:1}
+.jp-band .art-head{margin:0}
+.jp-band h1{font-size:clamp(2.3rem,6.5vw,3.8rem)}
+.jp-band .lead{color:#D7E0CF}
+.prose .riesgo::before{border:0}
+
+.rel{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:14px;border-radius:18px;border:1px solid rgba(255,210,63,.5);background:linear-gradient(180deg,rgba(255,210,63,.07),transparent 70%),var(--surface);text-decoration:none;color:inherit;box-shadow:0 0 34px -18px var(--glow);transition:border-color .2s ease,box-shadow .2s ease}
+.rel:hover{border-color:var(--gold);box-shadow:0 0 34px -10px var(--glow)}
+.rel img{width:120px;height:80px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+.rel .k{font:500 .7rem/1.3 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.rel b{display:block;font:500 1.25rem/1.2 var(--font-display);color:var(--ink);margin:4px 0}
+.rel span.t{font-size:.9rem;color:var(--muted)}
+.rel .go{display:block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--gold)}
+@media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
+</style>
+<style>.todas-wrap{position:relative;display:inline-flex}
+.todas-menu{position:absolute;left:0;top:calc(100% + 8px);width:min(330px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px;display:flex;flex-direction:column;box-shadow:0 24px 60px -20px #000;z-index:30}
+.todas-menu[hidden]{display:none}
+.todas-menu .tm-h{display:block;font:500 .66rem/1.2 var(--font-mono);color:var(--gold);letter-spacing:.1em;text-transform:uppercase;padding:10px 12px 8px}
+.todas-menu a{display:flex;align-items:center;gap:12px;padding:12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25;border-top:1px solid var(--line)}
+.todas-menu a .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:600 .78rem/1 var(--font-mono);color:var(--gold);border:1px solid rgba(255,210,63,.45)}
+.todas-menu a .t{display:flex;flex-direction:column;gap:3px;min-width:0}
+.todas-menu a small{display:block;font:500 .66rem/1.2 var(--font-mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.todas-menu a:hover{background:rgba(255,210,63,.08);color:var(--gold);border-radius:10px}
+</style><style>/* menús móviles (va al final para ganar a los estilos base) */@media (max-width:900px){.nav-links{display:flex}.nav-links li:not(.has-menu){display:none}.nav .wrap{gap:10px}.logo{margin-right:auto}}@media (max-width:440px){.nav-links{gap:6px}.nav-arts summary{padding:8px 11px;font-size:.86rem}.logo{font-size:1.05rem}.nav .btn-gold{display:none}}</style>
 </head>
 <body>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
@@ -855,9 +899,10 @@ a.f-card { text-decoration: none; color: inherit; }
       Formalítica
     </a>
     <ul class="nav-links">
+      <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="formaciones/master-en-cursos-online-opiniones/"><span class="n">1</span><span class="t"><small>Crear cursos online · 16/20</small>Máster en Cursos Online</span></a><a href="formaciones/insta-leads-opiniones/"><span class="n">2</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="formaciones/cake-designer-opiniones/"><span class="n">3</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">4</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="formaciones/fashion-lab-business-opiniones/"><span class="n">5</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a class="all" href="#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="articulos/">Ver todos los artículos →</a></div></details></li>
       <li><a href="#formaciones" data-goto="mentoria">Mentorías</a></li>
-      <li><a href="#formaciones">Formaciones analizadas</a></li>
+      
       <li><a href="#comparativas">Comparativas</a></li>
       <li><a href="sobre-nosotros/">Sobre nosotros</a></li>
       <li><a href="contacto/">Contacto</a></li>
@@ -929,6 +974,17 @@ a.f-card { text-decoration: none; color: inherit; }
     <span class="meta">Curso · Wyckoff y VSA · Bitcoin</span>
     <span class="go-real">Ver análisis completo →</span>
     <span class="seal">Análisis en curso</span>
+  </a><a class="card info feature real" data-cats="diseno oficios curso" href="formaciones/fashion-lab-business-opiniones/" aria-label="Ver el análisis de Fashion Lab Business">
+    <span class="thumb media-box light" style="--img:url(img/fashion-lab-business.webp)"><img src="img/fashion-lab-business.webp" alt="" loading="lazy"></span>
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 3 6l2 4 2-1v11h10V9l2 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg></span>
+      <span class="type curso">Curso</span>
+    </div>
+    <span class="cat">Moda</span>
+    <h3>Fashion Lab Business</h3>
+    <span class="meta">Curso · Crear una marca · 1.997 €</span>
+    <span class="go-real">Ver análisis completo →</span>
+    <span class="seal">Análisis en curso</span>
   </a><article class="card info feature" data-cats="idiomas curso">
     <div class="top">
       <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span>
@@ -978,6 +1034,17 @@ a.f-card { text-decoration: none; color: inherit; }
     <span class="cat">Trading</span>
     <h3>El Método Mikel Vázquez</h3>
     <span class="meta">Curso · Wyckoff y VSA · Bitcoin</span>
+    <span class="go-real">Ver análisis completo →</span>
+    <span class="seal">Análisis en curso</span>
+  </a><a class="card info feature real" data-cats="diseno oficios curso" href="formaciones/fashion-lab-business-opiniones/" aria-hidden="true" tabindex="-1">
+    <span class="thumb media-box light" style="--img:url(img/fashion-lab-business.webp)"><img src="img/fashion-lab-business.webp" alt="" loading="lazy"></span>
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 3 6l2 4 2-1v11h10V9l2 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg></span>
+      <span class="type curso">Curso</span>
+    </div>
+    <span class="cat">Moda</span>
+    <h3>Fashion Lab Business</h3>
+    <span class="meta">Curso · Crear una marca · 1.997 €</span>
     <span class="go-real">Ver análisis completo →</span>
     <span class="seal">Análisis en curso</span>
   </a><article class="card info feature" data-cats="idiomas curso" aria-hidden="true" tabindex="-1">
@@ -1223,7 +1290,7 @@ a.f-card { text-decoration: none; color: inherit; }
       </div>
 
       <div class="filter" role="group" aria-label="Filtrar formaciones">
-        <button class="chip" type="button" data-filter="todas" aria-pressed="true">Todas</button>
+        <span class="todas-wrap"><button class="chip" type="button" data-filter="todas" aria-pressed="true" aria-expanded="false" aria-controls="todas-menu" id="todas-btn">Todas <span aria-hidden="true">▾</span></button><span class="todas-menu" id="todas-menu" hidden><span class="tm-h">Formaciones analizadas</span><a href="formaciones/master-en-cursos-online-opiniones/"><span class="n">1</span><span class="t"><small>Crear cursos online · 16/20</small>Máster en Cursos Online</span></a><a href="formaciones/insta-leads-opiniones/"><span class="n">2</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="formaciones/cake-designer-opiniones/"><span class="n">3</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">4</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="formaciones/fashion-lab-business-opiniones/"><span class="n">5</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a></span></span>
         <button class="chip" type="button" data-filter="curso" aria-pressed="false">Cursos</button>
         <button class="chip" type="button" data-filter="mentoria" aria-pressed="false">Mentorías</button>
         <button class="chip" type="button" data-filter="herramienta" aria-pressed="false">Herramientas</button>
@@ -1268,6 +1335,16 @@ a.f-card { text-decoration: none; color: inherit; }
       <div class="score-line"><span class="score"><b>6</b><span>/7 verificados</span></span><span class="verdict v0">Análisis en curso</span></div>
       <div class="pips" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="ok"></i><i class="ok"></i><i class="pend"></i><i class="pend"></i><i class="ok"></i><i class="ok"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="pend"></i><i class="bad"></i></div>
       <span class="alert">✕ Falla en 1 punto clave · 13 pendientes</span>
+      <span class="go">Ver análisis completo →</span>
+    </a>
+      <a class="f-card" href="formaciones/fashion-lab-business-opiniones/" data-tipo="curso">
+      <span class="f-thumb media-box light" style="--img:url(img/fashion-lab-business.webp)"><img src="img/fashion-lab-business.webp" alt="" loading="lazy"></span>
+      <div class="top"><span class="cat">Moda · Crear una marca</span><span style="display:flex;gap:6px"><span class="type curso">Curso</span></span></div>
+      <h3>Fashion Lab Business</h3>
+      <span class="meta">Tamara Press · 49 lecciones · 1.997 € · 15 días de garantía</span>
+      <div class="score-line"><span class="score"><b>13</b><span>/15 verificados</span></span><span class="verdict v0">Análisis en curso</span></div>
+      <div class="pips" aria-hidden="true"><i class="pend"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="bad"></i><i class="ok"></i><i class="ok"></i><i class="pend"></i><i class="ok"></i><i class="pend"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="pend"></i><i class="pend"></i><i class="bad"></i><i class="ok"></i></div>
+      <span class="alert">✕ Falla en 1 punto clave · 5 pendientes</span>
       <span class="go">Ver análisis completo →</span>
     </a>
       <a class="f-card tool-card" href="herramientas/tradesize-pro/" data-tipo="herramienta">
@@ -1424,6 +1501,12 @@ a.f-card { text-decoration: none; color: inherit; }
   }
   document.querySelectorAll("[data-filter]").forEach(b => b.addEventListener("click", () => filtrar(b.dataset.filter)));
   document.querySelectorAll("[data-goto]").forEach(a => a.addEventListener("click", () => filtrar(a.dataset.goto)));
+  const tb=document.getElementById("todas-btn"), tm=document.getElementById("todas-menu");
+  if (tb && tm) {
+    tb.addEventListener("click", e => { e.stopPropagation(); const o = tm.hidden; tm.hidden = !o; tb.setAttribute("aria-expanded", String(o)); });
+    document.addEventListener("click", e => { if (!tm.hidden && !tm.contains(e.target)) { tm.hidden = true; tb.setAttribute("aria-expanded","false"); } });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && !tm.hidden) { tm.hidden = true; tb.setAttribute("aria-expanded","false"); tb.focus(); } });
+  }
 })();
 </script>
 <script>
@@ -1507,4 +1590,5 @@ const FORM_ENDPOINT = "";
 </body>
 </html>
 
+<script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 </body></html>
