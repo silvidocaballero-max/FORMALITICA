@@ -8,7 +8,7 @@ lang: es
 * [Formaciones analizadas](https://compratuformacion.com/#formaciones)
 * Programa de Riqueza Consciente    [01 Resumen: para quién es](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#resumen)[02 Qué incluye y precio](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#precio)[03 Temario](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#temario)[04 Los 20 puntos analizados](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#puntos)[05 Experiencias de usuarios](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#experiencias)[06 Mi opinión](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#opinion)[07 Veredicto: a favor y en contra](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#veredicto)[08 Fuentes consultadas](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#fuentes)[09 Preguntas frecuentes](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#preguntas-frecuentes)[10 Otras formaciones analizadas](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/#otras)
 
-  Imagen ilustrativa: manifestación y abundancia
+  Cristóbal Amo · imagen promocional de su web
 
 Curso Desarrollo personal · Manifestación
 
