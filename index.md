@@ -43,7 +43,15 @@ Moda
 
 Curso · Crear una marca · 1.997 €
 Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/)
+Análisis en curso](https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/)[Curso
+
+Desarrollo personal
+
+### Programa de Riqueza Consciente
+
+Curso · Manifestación · 777 €
+Ver análisis completo →
+Análisis en curso](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/)
 
 Curso
 
@@ -209,6 +217,16 @@ Tamara Press · 49 lecciones · 1.997 € · 15 días de garantía
 
 ✕ Falla en 1 punto clave · 5 pendientes
 Ver análisis completo →](https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/)
+[Desarrollo personal · Manifestación Curso
+
+### Programa de Riqueza Consciente
+
+Cristóbal Amo · 8 módulos · 777 € · 15 días de garantía
+
+**4** /9 verificados  Análisis en curso
+
+✕ Falla en 3 puntos clave · 11 pendientes
+Ver análisis completo →](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/)
 [Trading · Gestión del riesgo Herramienta
 
 ### TradeSize Pro
