@@ -21,14 +21,6 @@ Sin letra pequeña
 
 [Curso
 
-Crear cursos online
-
-### Máster en Cursos Online
-
-Curso · 227 US$ · Zoom cada 15 días
-Ver análisis completo →
-Analizada · 16/20 puntos](https://compratuformacion.com/formaciones/master-en-cursos-online-opiniones/)[Curso
-
 Trading
 
 ### El Método Mikel Vázquez
@@ -167,16 +159,6 @@ Revisamos cada curso y cada mentoría con la misma lista de 20 puntos que cualqu
 *◷* Pendiente de verificar
 **★**  Punto clave: de los que más preocupan a los usuarios
 
-[Crear cursos online Curso
-
-### Máster en Cursos Online
-
-Marcelo Rodríguez · 17 secciones · 123 clases · 7 h + Zoom cada 15 días · 227 US$ · pago único
-
-**16** /20  Recomendable con reservas
-
-✕ Falla en 2 puntos clave
-Ver análisis completo →](https://compratuformacion.com/formaciones/master-en-cursos-online-opiniones/)
 [Marketing en Instagram Herramienta
 
 ### Insta Leads

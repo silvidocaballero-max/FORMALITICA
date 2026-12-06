@@ -201,7 +201,6 @@ Formalítica es afiliada de esta formación. Si compras a través de nuestro enl
 
 ## Otras formaciones analizadas
 
-* [Máster en Cursos Online](https://compratuformacion.com/formaciones/master-en-cursos-online-opiniones/) · 16/20 puntos · Recomendable con reservas
 * [Insta Leads](https://compratuformacion.com/formaciones/insta-leads-opiniones/) · 14/20 puntos · Recomendable con reservas
 * [Cake Designer](https://compratuformacion.com/formaciones/cake-designer-opiniones/) · 15/19 puntos · Recomendable con reservas
 * [El Método Mikel Vázquez](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/) · Análisis en curso

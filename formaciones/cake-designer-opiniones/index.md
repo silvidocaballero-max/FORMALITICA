@@ -180,7 +180,7 @@ Lo veo para tres perfiles:
 
 * Quien quiere sorprender a los suyos y pasar de comprar la tarta a ser quien la trae.
 * Quien sueña con un pequeño negocio desde casa. Una tarta decorada se vende muy por encima de lo que cuestan sus ingredientes, y el curso incluye un módulo para mover tus creaciones en redes sociales.
-* Quien ya domina la repostería y quiere enseñarla. Ese conocimiento puede convertirse en tu propio curso online, que es justo lo que enseña el [Máster en Cursos Online](https://compratuformacion.com/formaciones/master-en-cursos-online-opiniones/) que también he analizado.
+* Quien ya domina la repostería y quiere enseñarla. Ese conocimiento puede convertirse en tu propio curso online.
 
 Tiene pegas, y te las cuento. Promete hacerte «maestro repostero en tan solo 30 días» y la página de pago mete prisa con un contador. No hagas caso a ninguna de las dos cosas: la repostería pide práctica, así que date el tiempo que necesites. Todavía tiene pocas valoraciones (9, con un 4,8 sobre 5 y un 96 % positivas), y la trayectoria del profesor, Manuel Guerrero, solo la cuenta su propia publicidad. Si piensas vender, infórmate antes de los requisitos sanitarios de tu comunidad y no vendas tartas con personajes con licencia.
 
@@ -261,5 +261,4 @@ Formalítica es afiliada de esta formación. Si compras a través de nuestro enl
 
 ## Otras formaciones analizadas
 
-* [Máster en Cursos Online](https://compratuformacion.com/formaciones/master-en-cursos-online-opiniones/) · 16/20 puntos · Recomendable con reservas
 * [Insta Leads](https://compratuformacion.com/formaciones/insta-leads-opiniones/) · 14/20 puntos · Recomendable con reservas
