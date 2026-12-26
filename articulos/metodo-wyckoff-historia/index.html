@@ -20,9 +20,9 @@
 <meta property="og:image:alt" content="Del arroz de Osaka a Wall Street | Formalítica">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -570,8 +570,10 @@ a.f-card { text-decoration: none; color: inherit; }
 @media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Del arroz de Osaka a Wall Street", "description": "Cómo los comerciantes de arroz de Osaka, Charles Dow y Richard Wyckoff enseñaron a leer lo que piensa el mercado.", "image": "https://compratuformacion.com/img/articulos/metodo-wyckoff-historia/portada.webp", "author": {"@type": "Person", "name": "J. Caballero"}, "publisher": {"@id": "https://compratuformacion.com/#organization"}, "datePublished": "2026-11-26", "inLanguage": "es", "mainEntityOfPage": "https://compratuformacion.com/articulos/metodo-wyckoff-historia/"}</script>
+<link rel="stylesheet" href="../../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -587,14 +589,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../../formaciones/insta-leads-opiniones/"><span class="n">1</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../../formaciones/cake-designer-opiniones/"><span class="n">2</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../../formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">3</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../../formaciones/fashion-lab-business-opiniones/"><span class="n">4</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">5</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/" aria-current="page"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page arts">
+<main id="contenido" tabindex="-1" class="page arts">
   <div class="wrap">
     <article class="articulo">
       <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../../">Inicio</a></li><li><a href="../">Artículos</a></li><li aria-current="page">Del arroz de Osaka a Wall Street</li></ol></nav>
@@ -604,44 +606,44 @@ a.f-card { text-decoration: none; color: inherit; }
         <p class="lead">Cómo los comerciantes de arroz de Osaka, Charles Dow y Richard Wyckoff enseñaron a leer lo que piensa el mercado.</p>
         <div class="byline"><span>Por <b>J. Caballero</b></span><span>Noviembre de 2026</span><span>6 min de lectura</span></div>
       </header></div>
-      <figure class="art-portada"><img src="../../img/articulos/metodo-wyckoff-historia/portada.webp" alt="Del arroz de Osaka a Wall Street: un comerciante japonés mira hacia Wall Street"></figure>
+      <figure class="art-portada"><img width="1130" height="582" src="../../img/articulos/metodo-wyckoff-historia/portada.webp" alt="Del arroz de Osaka a Wall Street: un comerciante japonés mira hacia Wall Street"></figure>
       <div class="prose">
         <p>Hay una pregunta que se repite desde hace casi trescientos años, en un muelle de Osaka y en una pantalla de Madrid: ¿qué está pensando el mercado? Este artículo cuenta cómo se ha intentado responderla, desde los comerciantes de arroz japoneses hasta Richard Wyckoff, y por qué su método sigue siendo uno de los más estudiados hoy.</p>
         <h2>Osaka, siglo XVIII: el arroz que se convirtió en gráfico</h2>
         <p>En el Japón del siglo XVIII el arroz no era solo comida: era dinero. Los señores feudales cobraban impuestos en arroz y los comerciantes lo compraban y vendían en la lonja de Dojima, en Osaka. Allí se empezó a negociar algo nuevo: no el arroz que había en el almacén, sino el de la próxima cosecha. Es uno de los primeros mercados de futuros organizados de la historia.</p>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p2.webp" loading="lazy" alt="La lonja de arroz de Dojima, en Osaka, donde nació uno de los primeros mercados de futuros."><figcaption>La lonja de arroz de Dojima, en Osaka, donde nació uno de los primeros mercados de futuros.</figcaption></figure>
+        <figure><img width="1074" height="582" src="../../img/articulos/metodo-wyckoff-historia/osaka-p2.webp" loading="lazy" alt="La lonja de arroz de Dojima, en Osaka, donde nació uno de los primeros mercados de futuros."><figcaption>La lonja de arroz de Dojima, en Osaka, donde nació uno de los primeros mercados de futuros.</figcaption></figure>
         <p>Entre aquellos comerciantes destacó Munehisa Homma. Su idea fue sencilla y poderosa: anotar cada día cuatro datos del precio (la apertura, el cierre, el máximo y el mínimo) y fijarse en algo que otros pasaban por alto, la emoción de la gente que compraba y vendía. Homma entendió que el precio no solo reflejaba la oferta de arroz, sino también el miedo y la codicia de los operadores.</p>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p3.webp" loading="lazy" alt="Munehisa Homma anotaba cada día la apertura, el cierre, el máximo y el mínimo."><figcaption>Munehisa Homma anotaba cada día la apertura, el cierre, el máximo y el mínimo.</figcaption></figure>
+        <figure><img width="1056" height="582" src="../../img/articulos/metodo-wyckoff-historia/osaka-p3.webp" loading="lazy" alt="Munehisa Homma anotaba cada día la apertura, el cierre, el máximo y el mínimo."><figcaption>Munehisa Homma anotaba cada día la apertura, el cierre, el máximo y el mínimo.</figcaption></figure>
         <h2>Qué es una vela y qué te está contando</h2>
         <p>De esas anotaciones nacen las velas japonesas. Cada vela resume lo que pasó en un periodo de tiempo, sea un día, una hora o cinco minutos:</p>
         <ul>
           <li><b>El cuerpo</b> va de la apertura al cierre. Si el precio cerró más arriba de donde abrió, la vela es alcista; si cerró más abajo, bajista.</li>
           <li><b>Las mechas</b> marcan hasta dónde llegó el precio por arriba y por abajo antes de volver.</li>
         </ul>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p4-5.webp" loading="lazy" alt="Las partes de una vela japonesa, alcista y bajista."><figcaption>Las partes de una vela japonesa, alcista y bajista.</figcaption></figure>
+        <figure><img width="1238" height="572" src="../../img/articulos/metodo-wyckoff-historia/osaka-p4-5.webp" loading="lazy" alt="Las partes de una vela japonesa, alcista y bajista."><figcaption>Las partes de una vela japonesa, alcista y bajista.</figcaption></figure>
         <p>Una vela con una mecha larga hacia abajo, por ejemplo, cuenta una pequeña batalla: los vendedores empujaron fuerte, pero los compradores aparecieron y devolvieron el precio arriba. Leer velas es, en el fondo, leer quién ganó cada batalla.</p>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p6.webp" loading="lazy" alt="Una mecha larga cuenta quién ganó la batalla."><figcaption>Una mecha larga cuenta quién ganó la batalla.</figcaption></figure>
+        <figure><img width="906" height="572" src="../../img/articulos/metodo-wyckoff-historia/osaka-p6.webp" loading="lazy" alt="Una mecha larga cuenta quién ganó la batalla."><figcaption>Una mecha larga cuenta quién ganó la batalla.</figcaption></figure>
         <h2>Charles Dow: el mercado tiene tendencias</h2>
         <p>A finales del siglo XIX, en Nueva York, Charles Dow, cofundador de The Wall Street Journal, dio otro paso. Observó que los precios no se mueven al azar, sino en tendencias, y que esas tendencias pasan por fases. Sus ideas, conocidas después como teoría de Dow, son la base de casi todo el análisis técnico moderno.</p>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p7.webp" loading="lazy" alt="Charles Dow: el mercado se mueve en tendencias."><figcaption>Charles Dow: el mercado se mueve en tendencias.</figcaption></figure>
+        <figure><img width="1116" height="572" src="../../img/articulos/metodo-wyckoff-historia/osaka-p7.webp" loading="lazy" alt="Charles Dow: el mercado se mueve en tendencias."><figcaption>Charles Dow: el mercado se mueve en tendencias.</figcaption></figure>
         <h2>Richard Wyckoff: seguir el rastro del dinero grande</h2>
         <p>A principios del siglo XX llegó Richard D. Wyckoff, un operador que empezó como recadero en Wall Street con quince años. Durante décadas vio cómo los grandes operadores, a los que llamaba el «dinero inteligente», compraban y vendían de forma discreta antes de los grandes movimientos. Su conclusión cambió la forma de mirar un gráfico: si aprendes a reconocer las huellas que dejan, puedes ir a su favor en lugar de en contra.</p>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p8.webp" loading="lazy" alt="Richard Wyckoff siguió el rastro del «dinero inteligente» en Wall Street."><figcaption>Richard Wyckoff siguió el rastro del «dinero inteligente» en Wall Street.</figcaption></figure>
+        <figure><img width="1022" height="644" src="../../img/articulos/metodo-wyckoff-historia/osaka-p8.webp" loading="lazy" alt="Richard Wyckoff siguió el rastro del «dinero inteligente» en Wall Street."><figcaption>Richard Wyckoff siguió el rastro del «dinero inteligente» en Wall Street.</figcaption></figure>
         <p>Wyckoff resumió su método en tres leyes:</p>
         <ol>
           <li><b>Oferta y demanda.</b> Si hay más compradores que vendedores, el precio sube; si hay más vendedores, baja.</li>
           <li><b>Causa y efecto.</b> Un movimiento grande necesita una preparación previa. Cuanto más larga la preparación, mayor el movimiento posterior.</li>
           <li><b>Esfuerzo y resultado.</b> El volumen es el esfuerzo y el movimiento del precio, el resultado. Cuando no coinciden, algo está cambiando.</li>
         </ol>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p10.webp" loading="lazy" alt="Las tres leyes de Wyckoff."><figcaption>Las tres leyes de Wyckoff.</figcaption></figure>
+        <figure><img width="1124" height="644" src="../../img/articulos/metodo-wyckoff-historia/osaka-p10.webp" loading="lazy" alt="Las tres leyes de Wyckoff."><figcaption>Las tres leyes de Wyckoff.</figcaption></figure>
         <h2>Acumulación y distribución: las dos caras del mercado</h2>
         <p>El corazón del método son sus dos grandes fases. En la <b>acumulación</b>, el precio se mueve de lado después de una caída mientras el dinero grande compra sin hacer ruido. En la <b>distribución</b>, ocurre lo contrario: tras una subida, el precio se estanca mientras ese dinero vende poco a poco. Saber en cuál de las dos estás es la diferencia entre entrar justo antes del movimiento o justo cuando termina.</p>
-        <figure><img src="../../img/articulos/metodo-wyckoff-historia/osaka-p11.webp" loading="lazy" alt="Acumulación y distribución. Gráfico ilustrativo, no de un mercado real."><figcaption>Acumulación y distribución. Gráfico ilustrativo, no de un mercado real.</figcaption></figure>
+        <figure><img width="1114" height="644" src="../../img/articulos/metodo-wyckoff-historia/osaka-p11.webp" loading="lazy" alt="Acumulación y distribución. Gráfico ilustrativo, no de un mercado real."><figcaption>Acumulación y distribución. Gráfico ilustrativo, no de un mercado real.</figcaption></figure>
         <p>Casi cien años después, este enfoque, junto con el análisis de volumen conocido como VSA, sigue siendo la base de muchas formaciones de trading en español.</p>
         <h2>¿Y por dónde se empieza?</h2>
         <p>La historia de Homma, Dow y Wyckoff tiene algo en común: ninguno adivinaba el futuro. Observaban, anotaban y entendían el comportamiento de la gente mejor que los demás. Esa es una habilidad que se aprende, y entenderla te da criterio propio en lugar de depender de consejos ajenos.</p>
         <p class="cierre">Hoy existen formaciones que enseñan a leer el gráfico como lo hacían Homma y Wyckoff, paso a paso y con ejemplos reales. Quizá la próxima vez que mires una vela no veas solo un precio, sino quién ganó la batalla.</p>
-        <a class="rel" href="../../formaciones/metodo-mikel-vazquez-opiniones/"><img src="../../img/metodo-mikel-vazquez.webp" alt="" loading="lazy"><span><span class="k">Formación analizada</span><b>El Método Mikel Vázquez</b><span class="t">Un curso de trading con Wyckoff y VSA. Lee nuestro análisis en 20 puntos antes de decidir.</span><span class="go">Ver el análisis →</span></span></a>
+        <a class="rel" href="../../formaciones/metodo-mikel-vazquez-opiniones/"><img width="1200" height="678" src="../../img/metodo-mikel-vazquez.webp" alt="" loading="lazy"><span><span class="k">Formación analizada</span><b>El Método Mikel Vázquez</b><span class="t">Un curso de trading con Wyckoff y VSA. Lee nuestro análisis en 20 puntos antes de decidir.</span><span class="go">Ver el análisis →</span></span></a>
         <p class="riesgo"><b>Una nota importante sobre el riesgo</b>El trading conlleva un riesgo alto de perder dinero, y ningún método garantiza beneficios. Este artículo es divulgativo y no es una recomendación de inversión. Antes de operar con dinero real, formarte, practicar en cuenta demo y no arriesgar lo que no te puedas permitir perder es la mejor decisión que puedes tomar.</p>
       </div>
     </article>

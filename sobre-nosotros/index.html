@@ -20,9 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="index.md" title="Versión en Markdown">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -588,8 +588,10 @@ a.f-card { text-decoration: none; color: inherit; }
   ]
 }
 </script>
+<link rel="stylesheet" href="../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -605,14 +607,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../formaciones/insta-leads-opiniones/"><span class="n">1</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../formaciones/cake-designer-opiniones/"><span class="n">2</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">3</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../formaciones/fashion-lab-business-opiniones/"><span class="n">4</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">5</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page legal-page">
+<main id="contenido" tabindex="-1" class="page legal-page">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Sobre nosotros</li></ol></nav>
     <h1>Sobre Formalítica</h1>

@@ -1,0 +1,51 @@
+/* Formalítica · Capa común de mejoras. Se carga después de los estilos de cada página.
+   No cambia la paleta ni el fondo: solo legibilidad, accesibilidad y velocidad. */
+
+/* 1. Tipografías propias (antes se pedían a Google Fonts) */
+@font-face { font-family: "Bodoni Moda"; src: url(../fonts/bodoni-moda-latin-opsz-normal.woff2) format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url(../fonts/bodoni-moda-latin-opsz-italic.woff2) format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Manrope"; src: url(../fonts/manrope-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url(../fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+/* 2. Teclado y lector de pantalla */
+.saltar { position: fixed; left: 16px; top: -80px; z-index: 50; padding: 12px 18px; border-radius: 99px; background: var(--gold); color: #1B1600; font: 700 .95rem/1 var(--font-body); text-decoration: none; }
+.saltar:focus { top: calc(12px + env(safe-area-inset-top, 0px)); }
+main { scroll-margin-top: 80px; }
+section[id] { scroll-margin-top: 56px; }
+a, button, summary, select, label { touch-action: manipulation; }
+.cform :is(input, select, textarea):focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.cform [aria-invalid="true"] { border-color: var(--bad); }
+
+/* 3. Nada por debajo de 12 px */
+.nav-arts .menu a small, .todas-menu a small, .todas-menu .tm-h { font-size: .75rem; letter-spacing: .06em; }
+.type, .p-label, .rel .k, .seal, .ts-badge, .f-card .cat, .jump-k, .cta-inline small, .aff-box small, .p-card .src, .stype, figcaption, .rv-head :is(small, figcaption), .ck-head, .wall-note { font-size: .75rem !important; }
+.card.info :is(.cat, .meta, .seal), a.card.real .go-real { font-size: .75rem; }
+.card.info .cat, .f-card .cat { letter-spacing: .07em; }
+main small { font-size: .75rem !important; }
+.articulo figcaption { font-size: .88rem !important; }
+
+/* 4. Las cifras se alinean y el rojo llega al contraste AA (4,5:1) */
+.score, .price, .meta, .facts { font-variant-numeric: tabular-nums; }
+:root { --bad: #F39A80; }
+
+/* 5. Una nota provisional no debe parecer una nota cerrada */
+.f-card:has(.verdict.v0) .score b { color: var(--sage); text-shadow: none; }
+
+/* 6. Móvil: tarjetas más compactas */
+@media (max-width: 560px) {
+  .f-card .f-thumb { height: 184px; }
+  .f-card { gap: 11px; }
+}
+@media (max-width: 440px) { .nav-arts summary { min-height: 40px; } }
+
+/* 7. Cifras grandes: la Bodoni pierde los trazos finos (el € parecía una C) */
+.score b, .price { font-optical-sizing: none; font-variation-settings: "opsz" 20; }
+main:focus { outline: none; }
+.jump-list a span, .ts-visual .chip-res small { font-size: .75rem; }
+.wall-bar .pausa { white-space: nowrap; }
+@media (max-width: 440px) {
+  .logo { gap: 7px; }
+  .logo svg { width: 24px; height: 24px; }
+  .nav .nav-arts summary { padding: 8px 9px; font-size: .84rem; }
+}
+@media (max-width: 374px) { .logo svg { display: none; } }

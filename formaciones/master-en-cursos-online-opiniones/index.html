@@ -23,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="index.md" title="Versión en Markdown">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -282,8 +282,8 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .ck-head, .ck-row { display: grid; grid-template-columns: minmax(0, 1.2fr) 118px minmax(0, 1.4fr); gap: 16px; align-items: center; }
 .ck-head { padding: 0 16px 10px; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .ck-block { margin-top: 18px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface); }
-.ck-block h4 { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
-.ck-block h4 span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
+.ck-block :is(h2, h3, h4) { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
+.ck-block :is(h2, h3, h4) span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
 .ck-row { padding: 13px 16px; border-top: 1px solid var(--line); }
 .ck-row .pt { font-weight: 500; font-size: .95rem; }
 .ck-row .res { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 600; white-space: nowrap; }
@@ -299,7 +299,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 /* Experiencias y opinión */
 .rv-body { display: grid; gap: 28px; padding: 0 clamp(14px, 3vw, 32px) clamp(22px, 4vw, 40px); }
-.rv-body h4 { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
+.rv-body :is(h2, h3, h4) { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
 .exp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .exp { margin: 0; padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 12px; }
 .exp blockquote { margin: 0; font: italic 500 1.08rem/1.5 var(--font-display); }
@@ -325,7 +325,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .promo { display: grid; gap: 18px; padding: clamp(14px, 3vw, 32px); border-bottom: 1px solid var(--line); }
 .summary { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .p-card { padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; align-content: start; min-width: 0; }
-.p-card h4 { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
+.p-card :is(h2, h3, h4) { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
 .p-card p { color: #D7E0CF; font-size: .98rem; }
 .p-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: .92rem; color: var(--muted); }
 .p-card li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; }
@@ -344,7 +344,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .guarantee b { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(155,212,122,.18); color: var(--ok); font: 700 .8rem/1 var(--font-mono); }
 .pc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .videos-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; }
-.videos-head h4 { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
+.videos-head :is(h2, h3, h4) { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
 .vtag { font-size: .82rem; color: var(--muted); }
 .vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .vcard {
@@ -379,12 +379,12 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 .final { display: grid; gap: 16px; padding: clamp(18px, 3vw, 28px); border-radius: 20px; border: 1px solid var(--gold); background: linear-gradient(180deg, rgba(255,210,63,.07), transparent 50%), var(--surface); box-shadow: 0 0 50px -24px var(--glow); }
 .final-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
-.final-top h4 { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
+.final-top :is(h2, h3, h4) { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
 .final .pc2 .p-card { background: var(--bg-2); }
 .rec-text { font-size: 1.08rem; color: var(--ink); max-width: 70ch; }
 
 .sources { padding: 22px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; }
-.sources h4 { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
+.sources :is(h2, h3, h4) { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
 .src-note { font-size: .85rem; color: var(--muted); }
 .sources ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: .92rem; }
 .sources li a { color: var(--ink); text-decoration-color: rgba(255,210,63,.5); overflow-wrap: anywhere; }
@@ -737,8 +737,10 @@ a.f-card { text-decoration: none; color: inherit; }
 .rel .go{display:block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--gold)}
 @media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
 </style>
+<link rel="stylesheet" href="../../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -754,14 +756,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../../formaciones/master-en-cursos-online-opiniones/" aria-current="page"><span class="n">1</span><span class="t"><small>Crear cursos online · 16/20</small>Máster en Cursos Online</span></a><a href="../../formaciones/insta-leads-opiniones/"><span class="n">2</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../../formaciones/cake-designer-opiniones/"><span class="n">3</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../../formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">4</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../../formaciones/fashion-lab-business-opiniones/"><span class="n">5</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">6</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page">
+<main id="contenido" tabindex="-1" class="page">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol>
       <li><a href="../../">Inicio</a></li>
@@ -775,7 +777,7 @@ a.f-card { text-decoration: none; color: inherit; }
     <article class="review" id="analisis">
 
     <div class="rv-head has-media">
-      <figure class="rv-media"><span class="media-box" style="--img:url(../../img/master-cursos-online.webp)"><img src="../../img/master-cursos-online.webp" alt="Profesional grabando una clase de peluquería con un aro de luz"></span><figcaption>Imagen ilustrativa: crear y grabar tu propio curso</figcaption></figure>
+      <figure class="rv-media"><span class="media-box" style="--img:url(../../img/master-cursos-online.webp)"><img width="1200" height="800" src="../../img/master-cursos-online.webp" alt="Profesional grabando una clase de peluquería con un aro de luz"></span><figcaption>Imagen ilustrativa: crear y grabar tu propio curso</figcaption></figure>
       <div class="rv-info">
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="type curso">Curso</span><span class="eyebrow">Crear cursos online</span></div>
         <h1>Máster en Cursos Online<span class="h1-sub">Opiniones y análisis en 20 puntos</span></h1>
@@ -801,18 +803,18 @@ a.f-card { text-decoration: none; color: inherit; }
     <div class="promo" id="resumen">
       <div class="summary">
         <div class="p-card"><span class="p-label">En 10 segundos</span><p>Un programa para convertir lo que sabes en un curso online: de la idea a la publicación, con un acompañamiento por Zoom cada 15 días con el propio autor.</p></div>
-        <div class="p-card yes"><h4>Es para ti si…</h4><ul><li><span>Profesionales que quieren digitalizar su experiencia</span></li><li><span>Quien empieza desde cero con la tecnología</span></li><li><span>Quien valora tener acompañamiento en vivo</span></li></ul></div>
-        <div class="p-card no"><h4>No es para ti si…</h4><ul><li><span>Quien busca ingresos rápidos</span></li><li><span>Quien ya sabe crear y vender cursos: es de nivel inicial</span></li><li><span>Quien no puede dedicarle tiempo cada semana</span></li></ul></div>
+        <div class="p-card yes"><h2>Es para ti si…</h2><ul><li><span>Profesionales que quieren digitalizar su experiencia</span></li><li><span>Quien empieza desde cero con la tecnología</span></li><li><span>Quien valora tener acompañamiento en vivo</span></li></ul></div>
+        <div class="p-card no"><h3>No es para ti si…</h3><ul><li><span>Quien busca ingresos rápidos</span></li><li><span>Quien ya sabe crear y vender cursos: es de nivel inicial</span></li><li><span>Quien no puede dedicarle tiempo cada semana</span></li></ul></div>
       </div>
       <div class="cta-inline"><a class="btn btn-gold" href="https://go.hotmart.com/F108324425M" target="_blank" rel="sponsored noopener">Ver el Máster en Cursos Online</a><small>Enlace de afiliado · mismo precio para ti</small></div>
       <div class="offer" id="precio">
-        <div class="p-card inc"><h4>Qué incluye</h4><ul><li><span>17 secciones · 123 clases · 7 h de video</span></li><li><span>Sesiones por Zoom cada 15 días con el autor</span></li><li><span>Certificado de finalización</span></li><li><span>9 bonos: e-books y mini-cursos (tráfico web, libro en Amazon, ventas…)</span></li><li><span>Asesoría personalizada y comunidad de alumnos<span class="src">según otras fuentes</span></span></li><li><span>Dedicación recomendada: 30–60 min al día<span class="src">según otras fuentes</span></span></li></ul></div>
+        <div class="p-card inc"><h2>Qué incluye</h2><ul><li><span>17 secciones · 123 clases · 7 h de video</span></li><li><span>Sesiones por Zoom cada 15 días con el autor</span></li><li><span>Certificado de finalización</span></li><li><span>9 bonos: e-books y mini-cursos (tráfico web, libro en Amazon, ventas…)</span></li><li><span>Asesoría personalizada y comunidad de alumnos<span class="src">según otras fuentes</span></span></li><li><span>Dedicación recomendada: 30–60 min al día<span class="src">según otras fuentes</span></span></li></ul></div>
         <div class="p-card price-card"><span class="p-label">Precio y garantía</span><span class="price">227 US$</span><p style="font-size:.9rem;color:var(--muted)">Pago único, sin suscripción. Es el precio que muestra la página de pago; puede variar según tu país.</p><div class="guarantee"><b>7d</b><span>7 días para probarlo: si no te convence, te devuelven todo el dinero.</span></div></div>
       </div>
-      <div class="videos-head" id="testimonios"><div><span class="p-label">Lo que dicen sus alumnos</span><h4 style="margin-top:8px">Testimonios en video</h4></div><span class="vtag">Testimonios publicados por el autor del curso en su canal oficial de YouTube.</span></div>
+      <div class="videos-head" id="testimonios"><div><span class="p-label">Lo que dicen sus alumnos</span><h2 style="margin-top:8px">Testimonios en video</h2></div><span class="vtag">Testimonios publicados por el autor del curso en su canal oficial de YouTube.</span></div>
       <div class="vgrid"><figure class="vq">
           <a class="vthumb" href="https://www.youtube.com/watch?v=JXj_-QwfkG8" target="_blank" rel="noopener" aria-label="Ver el testimonio de Angélica en YouTube">
-            <img loading="lazy" src="../../img/t-angelica.webp" alt="Angélica, alumno del curso" >
+            <img width="576" height="432" loading="lazy" src="../../img/t-angelica.webp" alt="Angélica, alumno del curso" >
             <span class="rec">TESTIMONIO</span>
             <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
           </a>
@@ -820,7 +822,7 @@ a.f-card { text-decoration: none; color: inherit; }
           <figcaption><b>Angélica</b> · <a href="https://www.youtube.com/watch?v=JXj_-QwfkG8" target="_blank" rel="noopener">Ver vídeo ↗</a></figcaption>
         </figure><figure class="vq">
           <a class="vthumb" href="https://www.youtube.com/watch?v=8yx0s8NYHuU" target="_blank" rel="noopener" aria-label="Ver el testimonio de Roberto en YouTube">
-            <img loading="lazy" src="../../img/t-roberto.webp" alt="Roberto, alumno del curso" >
+            <img width="460" height="345" loading="lazy" src="../../img/t-roberto.webp" alt="Roberto, alumno del curso" >
             <span class="rec">TESTIMONIO</span>
             <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
           </a>
@@ -828,7 +830,7 @@ a.f-card { text-decoration: none; color: inherit; }
           <figcaption><b>Roberto</b> · Ingeniero mecánico · <a href="https://www.youtube.com/watch?v=8yx0s8NYHuU" target="_blank" rel="noopener">Ver vídeo ↗</a></figcaption>
         </figure><figure class="vq">
           <a class="vthumb" href="https://www.youtube.com/watch?v=HO9rKHBzf6A" target="_blank" rel="noopener" aria-label="Ver el testimonio de Griselda en YouTube">
-            <img loading="lazy" src="../../img/t-griselda.webp" alt="Griselda, alumno del curso" >
+            <img width="537" height="402" loading="lazy" src="../../img/t-griselda.webp" alt="Griselda, alumno del curso" >
             <span class="rec">TESTIMONIO</span>
             <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
           </a>
@@ -836,7 +838,7 @@ a.f-card { text-decoration: none; color: inherit; }
           <figcaption><b>Griselda</b> · <a href="https://www.youtube.com/watch?v=HO9rKHBzf6A" target="_blank" rel="noopener">Ver vídeo ↗</a></figcaption>
         </figure><figure class="vq">
           <a class="vthumb" href="https://www.youtube.com/watch?v=OTY8dl17VH0" target="_blank" rel="noopener" aria-label="Ver el testimonio de Brayan en YouTube">
-            <img loading="lazy" src="../../img/t-brayan.webp" alt="Brayan, alumno del curso" >
+            <img width="409" height="306" loading="lazy" src="../../img/t-brayan.webp" alt="Brayan, alumno del curso" >
             <span class="rec">TESTIMONIO</span>
             <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
           </a>
@@ -848,7 +850,7 @@ a.f-card { text-decoration: none; color: inherit; }
     <div class="checks" id="puntos">
       <span class="p-label" style="display:block;margin:0 0 6px 16px">El análisis completo: 20 puntos</span>
       <div class="ck-head"><span>Punto analizado</span><span>Resultado</span><span>Comentario</span></div>
-      <div class="ck-block"><h4>Antes de comprar<span>3/5</span></h4><div class="ck-row">
+      <div class="ck-block"><h3>Antes de comprar<span>3/5</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Temario completo visible antes de pagar</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">La página del producto muestra las 17 secciones, 123 clases y 7 horas de contenido.</span>
@@ -868,7 +870,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt"><b class="key" title="Punto clave">★</b> No promete ingresos ni resultados garantizados</span>
         <span class="res bad"><i class="mark bad" aria-hidden="true">✕</i>No cumple</span>
         <span class="nt">«En menos de 30 días» y, en un bono, «tu producto se venderá sí o sí». También dice que no es para quien busca resultados rápidos.</span>
-      </div></div><div class="ck-block"><h4>Condiciones de compra<span>4/4</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Condiciones de compra<span>4/4</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Garantía de devolución con plazo claro</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Garantía de 7 días con devolución de todo el dinero.</span>
@@ -884,7 +886,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Acceso inmediato tras el pago</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Los datos de acceso llegan por email tras el pago.</span>
-      </div></div><div class="ck-block"><h4>Contenido anunciado<span>4/4</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Contenido anunciado<span>4/4</span></h3><div class="ck-row">
         <span class="pt">Indica cuántas clases u horas incluye</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">123 clases y 7 horas de vídeo, más bonos.</span>
@@ -900,7 +902,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Clase gratuita, vídeo de muestra o vista previa</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Ofrece una clase gratuita («Entrenamiento») antes de comprar.</span>
-      </div></div><div class="ck-block"><h4>Soporte anunciado<span>3/3</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Soporte anunciado<span>3/3</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Ofrece soporte o acompañamiento para resolver dudas</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Acompañamiento por Zoom cada 15 días y teléfono personal del autor.</span>
@@ -912,7 +914,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Comunidad o sesiones en vivo</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Sesiones en vivo por Zoom cada 15 días.</span>
-      </div></div><div class="ck-block"><h4>Después y reputación<span>2/4</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Después y reputación<span>2/4</span></h3><div class="ck-row">
         <span class="pt">Acceso de por vida o plazo claro</span>
         <span class="res bad"><i class="mark bad" aria-hidden="true">✕</i>No cumple</span>
         <span class="nt">Dice que puedes entrar «las veces que quieras», pero no si el acceso es de por vida ni durante cuánto tiempo.</span>
@@ -933,11 +935,11 @@ a.f-card { text-decoration: none; color: inherit; }
 
     <div class="rv-body">
       <div id="experiencias">
-        <h4>Experiencias de usuarios</h4>
+        <h2>Experiencias de usuarios</h2>
         <div class="empty"><span><b style="color:var(--ink)">¿Hiciste Máster en Cursos Online?</b> Cuéntanos tu experiencia, buena o mala. Todavía no hemos publicado ninguna: solo publicamos las de personas que comprobamos que hicieron la formación.</span><a class="btn btn-line" href="../../?motivo=experiencia#contacto" style="padding:11px 18px;font-size:.9rem">Contar mi experiencia</a></div>
       </div>
       <div id="opinion">
-        <h4>Mi opinión</h4>
+        <h2>Mi opinión</h2>
         <div class="opinion">
           <span class="av" aria-hidden="true">JC</span>
           <div class="txt">
@@ -947,17 +949,17 @@ a.f-card { text-decoration: none; color: inherit; }
       </div>
       <div class="final" id="veredicto">
         <div class="final-top">
-          <div><span class="p-label">Veredicto final</span><h4>Recomendable con reservas</h4></div>
+          <div><span class="p-label">Veredicto final</span><h2>Recomendable con reservas</h2></div>
           <span class="score"><b>16</b><span>/20 puntos</span></span>
         </div>
         <div class="pc2">
-          <div class="p-card yes"><h4>A favor</h4><ul><li><span>Temario completo y visible antes de pagar</span></li><li><span>Acompañamiento en vivo cada 15 días, poco habitual a este precio</span></li><li><span>Pago único y 7 días de garantía</span></li><li><span>Trato directo con el autor y testimonios con cara</span></li></ul></div>
-          <div class="p-card no"><h4>En contra</h4><ul><li><span>Urgencia falsa: «solo por hoy» en todos los bonos</span></li><li><span>Promete resultados «en menos de 30 días»</span></li><li><span>No aclara si el acceso es de por vida</span></li><li><span>Muy pocas valoraciones independientes</span></li></ul></div>
+          <div class="p-card yes"><h3>A favor</h3><ul><li><span>Temario completo y visible antes de pagar</span></li><li><span>Acompañamiento en vivo cada 15 días, poco habitual a este precio</span></li><li><span>Pago único y 7 días de garantía</span></li><li><span>Trato directo con el autor y testimonios con cara</span></li></ul></div>
+          <div class="p-card no"><h3>En contra</h3><ul><li><span>Urgencia falsa: «solo por hoy» en todos los bonos</span></li><li><span>Promete resultados «en menos de 30 días»</span></li><li><span>No aclara si el acceso es de por vida</span></li><li><span>Muy pocas valoraciones independientes</span></li></ul></div>
         </div>
         <p class="rec-text">Recomendable para un perfil concreto: profesionales con conocimientos demostrables que trabajan en otra cosa y quieren crear su primer curso con alguien que les guíe. El marketing exagera, pero el producto que hay detrás es sólido y la garantía de 7 días permite comprobarlo sin riesgo.</p>
       </div>
       <div class="sources" id="fuentes">
-        <h4>Fuentes consultadas</h4>
+        <h2>Fuentes consultadas</h2>
         <p class="src-note">Revisadas en Noviembre 2026. Las webs de afiliados no cuentan como reseñas independientes: solo usamos sus datos marcados como «según otras fuentes».</p>
         <ol><li><a href="https://masterencursosonline.com/INSCRIPCIONES-ABIERTAS" target="_blank" rel="noopener nofollow">Página de venta del Máster ↗</a><span class="stype">Oficial</span></li><li><a href="https://hotmart.com/es/marketplace/productos/master-en-cursos-online-profesionales/R11051762P" target="_blank" rel="noopener nofollow">Ficha del producto con temario y valoraciones ↗</a><span class="stype">Plataforma de venta</span></li><li><a href="https://pay.hotmart.com/R11051762P" target="_blank" rel="noopener nofollow">Página de pago y precio ↗</a><span class="stype">Plataforma de venta</span></li><li><a href="https://www.youtube.com/@masterencursosonline" target="_blank" rel="noopener nofollow">Testimonios en vídeo del canal oficial ↗</a><span class="stype">Oficial</span></li><li><a href="https://cursoevaluado.com/opiniones-2026-del-curso-master-en-cursos-online/" target="_blank" rel="noopener nofollow">Opiniones del Máster en Curso Evaluado ↗</a><span class="stype aff">Web de afiliados</span></li></ol>
       </div>

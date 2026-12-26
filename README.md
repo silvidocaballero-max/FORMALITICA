@@ -15,6 +15,8 @@ La publica GitHub Pages desde la rama `main`, carpeta raíz. Cada cambio que se 
 | `legal/` | Información legal |
 | `img/` | Imágenes de las fichas |
 | `og/` | Imágenes para compartir en redes (1200×630) |
+| `css/mejoras.css` | Estilos comunes a todas las páginas: tipografías, accesibilidad y móvil |
+| `fonts/` | Tipografías propias (licencia OFL) |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Archivos para buscadores y buscadores de IA |
 
 ## Añadir una formación
@@ -30,4 +32,5 @@ La publica GitHub Pages desde la rama `main`, carpeta raíz. Cada cambio que se 
 4. Añade la tarjeta en la portada:
    - en el muro animado, dos veces (la segunda con `aria-hidden`);
    - en la cuadrícula de formaciones.
+   Los temas del selector usan `data-cats` de cada tarjeta del muro.
 5. Añade la URL en `sitemap.xml` y una línea en `llms.txt`.

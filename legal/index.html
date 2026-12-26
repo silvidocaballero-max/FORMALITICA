@@ -20,9 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="index.md" title="Versión en Markdown">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -279,8 +279,8 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .ck-head, .ck-row { display: grid; grid-template-columns: minmax(0, 1.2fr) 118px minmax(0, 1.4fr); gap: 16px; align-items: center; }
 .ck-head { padding: 0 16px 10px; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .ck-block { margin-top: 18px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface); }
-.ck-block h4 { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
-.ck-block h4 span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
+.ck-block :is(h3, h4) { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
+.ck-block :is(h3, h4) span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
 .ck-row { padding: 13px 16px; border-top: 1px solid var(--line); }
 .ck-row .pt { font-weight: 500; font-size: .95rem; }
 .ck-row .res { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 600; white-space: nowrap; }
@@ -296,7 +296,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 /* Experiencias y opinión */
 .rv-body { display: grid; gap: 28px; padding: 0 clamp(14px, 3vw, 32px) clamp(22px, 4vw, 40px); }
-.rv-body h4 { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
+.rv-body :is(h3, h4) { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
 .exp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .exp { margin: 0; padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 12px; }
 .exp blockquote { margin: 0; font: italic 500 1.08rem/1.5 var(--font-display); }
@@ -322,7 +322,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .promo { display: grid; gap: 18px; padding: clamp(14px, 3vw, 32px); border-bottom: 1px solid var(--line); }
 .summary { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .p-card { padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; align-content: start; min-width: 0; }
-.p-card h4 { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
+.p-card :is(h3, h4) { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
 .p-card p { color: #D7E0CF; font-size: .98rem; }
 .p-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: .92rem; color: var(--muted); }
 .p-card li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; }
@@ -341,7 +341,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .guarantee b { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(155,212,122,.18); color: var(--ok); font: 700 .8rem/1 var(--font-mono); }
 .pc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .videos-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; }
-.videos-head h4 { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
+.videos-head :is(h3, h4) { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
 .vtag { font-size: .82rem; color: var(--muted); }
 .vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .vcard {
@@ -376,12 +376,12 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 .final { display: grid; gap: 16px; padding: clamp(18px, 3vw, 28px); border-radius: 20px; border: 1px solid var(--gold); background: linear-gradient(180deg, rgba(255,210,63,.07), transparent 50%), var(--surface); box-shadow: 0 0 50px -24px var(--glow); }
 .final-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
-.final-top h4 { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
+.final-top :is(h3, h4) { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
 .final .pc2 .p-card { background: var(--bg-2); }
 .rec-text { font-size: 1.08rem; color: var(--ink); max-width: 70ch; }
 
 .sources { padding: 22px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; }
-.sources h4 { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
+.sources :is(h3, h4) { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
 .src-note { font-size: .85rem; color: var(--muted); }
 .sources ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: .92rem; }
 .sources li a { color: var(--ink); text-decoration-color: rgba(255,210,63,.5); overflow-wrap: anywhere; }
@@ -570,8 +570,10 @@ a.f-card { text-decoration: none; color: inherit; }
   ]
 }
 </script>
+<link rel="stylesheet" href="../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -587,14 +589,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../formaciones/insta-leads-opiniones/"><span class="n">1</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../formaciones/cake-designer-opiniones/"><span class="n">2</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">3</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../formaciones/fashion-lab-business-opiniones/"><span class="n">4</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">5</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page legal-page">
+<main id="contenido" tabindex="-1" class="page legal-page">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol><li><a href="../">Inicio</a></li><li aria-current="page">Información legal</li></ol></nav>
     <h1>Información legal</h1>
@@ -630,7 +632,7 @@ a.f-card { text-decoration: none; color: inherit; }
             <h5>Cuánto tiempo los guardamos</h5>
             <p>El tiempo necesario para atender tu mensaje y, como máximo, 12 meses después. Las opiniones publicadas se mantienen mientras no pidas que se retiren.</p>
             <h5>Quién más puede acceder</h5>
-            <p>Los proveedores que usamos para funcionar: Hostinger International Ltd., que aloja la web y el correo del dominio y recibe los mensajes del formulario de contacto, y Google (Gmail), donde los leemos y respondemos. Google puede tratar datos fuera del Espacio Económico Europeo y aplica las garantías previstas en el RGPD. Esta web carga tipografías de Google Fonts, lo que comunica tu dirección IP a Google.</p>
+            <p>Los proveedores que usamos para funcionar: Hostinger International Ltd., que aloja la web y el correo del dominio y recibe los mensajes del formulario de contacto, y Google (Gmail), donde los leemos y respondemos. Google puede tratar datos fuera del Espacio Económico Europeo y aplica las garantías previstas en el RGPD. Las tipografías se sirven desde esta misma web, sin pasar por Google.</p>
             <h5>Tus derechos</h5>
             <p>Puedes pedir el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos escribiendo a <a href="mailto:hola@compratuformacion.com">hola@compratuformacion.com</a>. Si crees que no los tratamos bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
           </div>

@@ -21,9 +21,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="index.md" title="Versión en Markdown">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -280,8 +280,8 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .ck-head, .ck-row { display: grid; grid-template-columns: minmax(0, 1.2fr) 118px minmax(0, 1.4fr); gap: 16px; align-items: center; }
 .ck-head { padding: 0 16px 10px; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .ck-block { margin-top: 18px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface); }
-.ck-block h4 { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
-.ck-block h4 span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
+.ck-block :is(h2, h3, h4) { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
+.ck-block :is(h2, h3, h4) span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
 .ck-row { padding: 13px 16px; border-top: 1px solid var(--line); }
 .ck-row .pt { font-weight: 500; font-size: .95rem; }
 .ck-row .res { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 600; white-space: nowrap; }
@@ -297,7 +297,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 /* Experiencias y opinión */
 .rv-body { display: grid; gap: 28px; padding: 0 clamp(14px, 3vw, 32px) clamp(22px, 4vw, 40px); }
-.rv-body h4 { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
+.rv-body :is(h2, h3, h4) { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
 .exp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .exp { margin: 0; padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 12px; }
 .exp blockquote { margin: 0; font: italic 500 1.08rem/1.5 var(--font-display); }
@@ -323,7 +323,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .promo { display: grid; gap: 18px; padding: clamp(14px, 3vw, 32px); border-bottom: 1px solid var(--line); }
 .summary { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .p-card { padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; align-content: start; min-width: 0; }
-.p-card h4 { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
+.p-card :is(h2, h3, h4) { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
 .p-card p { color: #D7E0CF; font-size: .98rem; }
 .p-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: .92rem; color: var(--muted); }
 .p-card li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; }
@@ -342,7 +342,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .guarantee b { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(155,212,122,.18); color: var(--ok); font: 700 .8rem/1 var(--font-mono); }
 .pc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .videos-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; }
-.videos-head h4 { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
+.videos-head :is(h2, h3, h4) { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
 .vtag { font-size: .82rem; color: var(--muted); }
 .vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .vcard {
@@ -377,12 +377,12 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 .final { display: grid; gap: 16px; padding: clamp(18px, 3vw, 28px); border-radius: 20px; border: 1px solid var(--gold); background: linear-gradient(180deg, rgba(255,210,63,.07), transparent 50%), var(--surface); box-shadow: 0 0 50px -24px var(--glow); }
 .final-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
-.final-top h4 { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
+.final-top :is(h2, h3, h4) { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
 .final .pc2 .p-card { background: var(--bg-2); }
 .rec-text { font-size: 1.08rem; color: var(--ink); max-width: 70ch; }
 
 .sources { padding: 22px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; }
-.sources h4 { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
+.sources :is(h2, h3, h4) { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
 .src-note { font-size: .85rem; color: var(--muted); }
 .sources ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: .92rem; }
 .sources li a { color: var(--ink); text-decoration-color: rgba(255,210,63,.5); overflow-wrap: anywhere; }
@@ -735,8 +735,10 @@ a.f-card { text-decoration: none; color: inherit; }
 .rel .go{display:block;margin-top:6px;font-weight:700;font-size:.9rem;color:var(--gold)}
 @media (max-width:480px){.rel{grid-template-columns:90px minmax(0,1fr);gap:12px}.rel img{width:90px;height:64px}.rel b{font-size:1.1rem}}
 </style>
+<link rel="stylesheet" href="../../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -752,14 +754,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../../formaciones/insta-leads-opiniones/"><span class="n">1</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../../formaciones/cake-designer-opiniones/" aria-current="page"><span class="n">2</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../../formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">3</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../../formaciones/fashion-lab-business-opiniones/"><span class="n">4</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">5</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page">
+<main id="contenido" tabindex="-1" class="page">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol>
       <li><a href="../../">Inicio</a></li>
@@ -773,7 +775,7 @@ a.f-card { text-decoration: none; color: inherit; }
     <article class="review" id="analisis">
 
     <div class="rv-head has-media">
-      <figure class="rv-media"><span class="media-box" style="--img:url(../../img/cake-designer.webp)"><img src="../../img/cake-designer.webp" alt="Manuel Guerrero, profesor de Cake Designer, en la portada del curso"></span><figcaption>Portada oficial del curso</figcaption></figure>
+      <figure class="rv-media"><span class="media-box" style="--img:url(../../img/cake-designer.webp)"><img width="900" height="900" src="../../img/cake-designer.webp" alt="Manuel Guerrero, profesor de Cake Designer, en la portada del curso"></span><figcaption>Portada oficial del curso</figcaption></figure>
       <div class="rv-info">
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="type curso">Curso</span><span class="eyebrow">Repostería y diseño de tartas</span></div>
         <h1>Cake Designer<span class="h1-sub">Opiniones y análisis en 20 puntos</span></h1>
@@ -798,19 +800,19 @@ a.f-card { text-decoration: none; color: inherit; }
     <div class="promo" id="resumen">
       <div class="summary">
         <div class="p-card"><span class="p-label">En 10 segundos</span><p>Un curso de repostería y decoración de tartas que va del bizcocho básico al montaje de tortas de tres pisos, el fondant y las figuras, con bonos pensados para vender tus tartas, asesorías en vivo y acompañamiento por WhatsApp.</p></div>
-        <div class="p-card yes"><h4>Es para ti si…</h4><ul><li><span>Empiezas en repostería o tienes nociones y quieres decorar tartas</span></li><li><span>Quieres vender tartas por encargo desde casa</span></li><li><span>Aprendes mejor con recetas paso a paso en vídeo</span></li></ul></div>
-        <div class="p-card no"><h4>No es para ti si…</h4><ul><li><span>Ya eres repostero profesional: es de nivel inicial e intermedio</span></li><li><span>Quieres vender tartas con personajes famosos: necesitarías licencia</span></li><li><span>Esperas ser profesional en 30 días: la repostería pide práctica</span></li></ul></div>
+        <div class="p-card yes"><h2>Es para ti si…</h2><ul><li><span>Empiezas en repostería o tienes nociones y quieres decorar tartas</span></li><li><span>Quieres vender tartas por encargo desde casa</span></li><li><span>Aprendes mejor con recetas paso a paso en vídeo</span></li></ul></div>
+        <div class="p-card no"><h3>No es para ti si…</h3><ul><li><span>Ya eres repostero profesional: es de nivel inicial e intermedio</span></li><li><span>Quieres vender tartas con personajes famosos: necesitarías licencia</span></li><li><span>Esperas ser profesional en 30 días: la repostería pide práctica</span></li></ul></div>
       </div>
       <div class="cta-inline"><a class="btn btn-gold" href="https://go.hotmart.com/W108528336F" target="_blank" rel="sponsored noopener">Ver Cake Designer</a><small>Enlace de afiliado · mismo precio para ti</small></div>
       <div class="offer" id="precio">
-        <div class="p-card inc"><h4>Qué incluye</h4><ul><li><span>117 clases y 49 h de vídeo en 21 bloques: bizcochos, rellenos, remojos, ganaches, coberturas y fondant</span></li><li><span>Bloque de repostería saludable</span></li><li><span>Montaje de tortas de 2 y 3 pisos, tortas talladas, figuras y pintura en fondant</span></li><li><span>Galletas, manga y boquillas, y redes sociales y fotografía de tus tartas</span></li><li><span>Bonos: cálculo de costos, aerógrafo manual y recetas extra (brownie, cupcakes, tres leches, alfajores…)</span></li><li><span>Asesorías en vivo cada 15 días o cada mes, asesoría privada y clases privadas con estudiantes</span></li><li><span>Acompañamiento por el WhatsApp personal del profesor y grupos privados en Telegram y Facebook</span></li><li><span>App para ver las clases sin conexión y actualizaciones futuras incluidas</span></li><li><span>Acceso de por vida y certificado de finalización</span></li><li><span>Detalle de los bonos tomado del material oficial para afiliados<span class="src">según otras fuentes</span></span></li></ul></div>
+        <div class="p-card inc"><h2>Qué incluye</h2><ul><li><span>117 clases y 49 h de vídeo en 21 bloques: bizcochos, rellenos, remojos, ganaches, coberturas y fondant</span></li><li><span>Bloque de repostería saludable</span></li><li><span>Montaje de tortas de 2 y 3 pisos, tortas talladas, figuras y pintura en fondant</span></li><li><span>Galletas, manga y boquillas, y redes sociales y fotografía de tus tartas</span></li><li><span>Bonos: cálculo de costos, aerógrafo manual y recetas extra (brownie, cupcakes, tres leches, alfajores…)</span></li><li><span>Asesorías en vivo cada 15 días o cada mes, asesoría privada y clases privadas con estudiantes</span></li><li><span>Acompañamiento por el WhatsApp personal del profesor y grupos privados en Telegram y Facebook</span></li><li><span>App para ver las clases sin conexión y actualizaciones futuras incluidas</span></li><li><span>Acceso de por vida y certificado de finalización</span></li><li><span>Detalle de los bonos tomado del material oficial para afiliados<span class="src">según otras fuentes</span></span></li></ul></div>
         <div class="p-card price-card"><span class="p-label">Precio y garantía</span><span class="price">228,69 €</span><p style="font-size:.9rem;color:var(--muted)">Pago único. Es el precio de la ficha de la plataforma para España; en la página de pago aparece como 197 US$ y puede variar según tu país. Al pagar se ofrece un extra opcional: <b style="color:var(--ink)">Deluxe Edition</b> por 300 US$ (antes 497).</p><div class="guarantee"><b>7d</b><span>7 días de garantía según la ficha de la plataforma. En ventas a Europa, sus normas fijan un mínimo de 15.</span></div></div>
       </div>
     </div>
     <div class="checks" id="puntos">
       <span class="p-label" style="display:block;margin:0 0 6px 16px">El análisis completo: 20 puntos</span>
       <div class="ck-head"><span>Punto analizado</span><span>Resultado</span><span>Comentario</span></div>
-      <div class="ck-block"><h4>Antes de comprar<span>2/5</span></h4><div class="ck-row">
+      <div class="ck-block"><h3>Antes de comprar<span>2/5</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Temario completo visible antes de pagar</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">La ficha de la plataforma muestra el temario completo: 21 bloques, del «Módulo 1 Introducción al mundo repostero» a la despedida.</span>
@@ -830,7 +832,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt"><b class="key" title="Punto clave">★</b> No promete ingresos ni resultados garantizados</span>
         <span class="res bad"><i class="mark bad" aria-hidden="true">✕</i>No cumple</span>
         <span class="nt">La portada del curso promete «conviértete en un maestro repostero en tan solo 30 días». No promete ingresos, pero sí un resultado en un plazo fijo.</span>
-      </div></div><div class="ck-block"><h4>Condiciones de compra<span>4/4</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Condiciones de compra<span>4/4</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Garantía de devolución con plazo claro</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">La ficha de la plataforma indica 7 días de garantía. En ventas a Europa, las normas de la plataforma fijan un mínimo de 15.</span>
@@ -846,7 +848,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Acceso inmediato tras el pago</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">El acceso llega por email tras el pago.</span>
-      </div></div><div class="ck-block"><h4>Contenido anunciado<span>4/4</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Contenido anunciado<span>4/4</span></h3><div class="ck-row">
         <span class="pt">Indica cuántas clases u horas incluye</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">117 clases y 49 horas de contenido, según la ficha de la plataforma. Ojo: en el apartado «Ventajas» la misma ficha habla de «+60 clases».</span>
@@ -862,7 +864,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Clase gratuita, vídeo de muestra o vista previa</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">El «Desafío Repostero», gratuito, ofrece 4 clases con recetas y certificado antes de comprar.</span>
-      </div></div><div class="ck-block"><h4>Soporte anunciado<span>3/3</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Soporte anunciado<span>3/3</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Ofrece soporte o acompañamiento para resolver dudas</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Acompañamiento personalizado por WhatsApp, incluido como bono.</span>
@@ -874,7 +876,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Comunidad o sesiones en vivo</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Asesorías en vivo cada 15 días o cada mes, clases privadas con estudiantes y grupos privados en Telegram y Facebook.</span>
-      </div></div><div class="ck-block"><h4>Después y reputación<span>2/3</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Después y reputación<span>2/3</span></h3><div class="ck-row">
         <span class="pt">Acceso de por vida o plazo claro</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Acceso de por vida con todas las actualizaciones futuras incluidas, según la ficha de la plataforma.</span>
@@ -895,11 +897,11 @@ a.f-card { text-decoration: none; color: inherit; }
 
     <div class="rv-body">
       <div id="experiencias">
-        <h4>Experiencias de usuarios</h4>
+        <h2>Experiencias de usuarios</h2>
         <div class="empty"><span><b style="color:var(--ink)">¿Hiciste Cake Designer?</b> Cuéntanos tu experiencia, buena o mala. Todavía no hemos publicado ninguna: solo publicamos las de personas que comprobamos que hicieron la formación.</span><a class="btn btn-line" href="../../?motivo=experiencia#contacto" style="padding:11px 18px;font-size:.9rem">Contar mi experiencia</a></div>
       </div>
       <div id="opinion">
-        <h4>Mi opinión</h4>
+        <h2>Mi opinión</h2>
         <div class="opinion">
           <span class="av" aria-hidden="true">JC</span>
           <div class="txt">
@@ -909,17 +911,17 @@ a.f-card { text-decoration: none; color: inherit; }
       </div>
       <div class="final" id="veredicto">
         <div class="final-top">
-          <div><span class="p-label">Veredicto final</span><h4>Recomendable con reservas</h4></div>
+          <div><span class="p-label">Veredicto final</span><h2>Recomendable con reservas</h2></div>
           <span class="score"><b>15</b><span>/19 puntos</span></span>
         </div>
         <div class="pc2">
-          <div class="p-card yes"><h4>A favor</h4><ul><li><span>Temario muy completo: del bizcocho al montaje de tres pisos</span></li><li><span>Curso práctico con más de 40 recetas</span></li><li><span>Reto gratuito para probar antes de comprar</span></li><li><span>117 clases, 49 h y asesorías en vivo con el profesor</span></li><li><span>4,8 sobre 5 y 96 % de reseñas positivas en la plataforma</span></li><li><span>Acceso de por vida con actualizaciones, app sin conexión y certificado</span></li></ul></div>
-          <div class="p-card no"><h4>En contra</h4><ul><li><span>Aún pocas valoraciones (9) y ninguna reseña independiente</span></li><li><span>Datos que no cuadran: «+60 clases» en un apartado y 117 en otro</span></li><li><span>Promete ser «maestro repostero en 30 días» y usa un contador de urgencia</span></li><li><span>Clases con personajes con licencia: no los vendas sin permiso</span></li></ul></div>
+          <div class="p-card yes"><h3>A favor</h3><ul><li><span>Temario muy completo: del bizcocho al montaje de tres pisos</span></li><li><span>Curso práctico con más de 40 recetas</span></li><li><span>Reto gratuito para probar antes de comprar</span></li><li><span>117 clases, 49 h y asesorías en vivo con el profesor</span></li><li><span>4,8 sobre 5 y 96 % de reseñas positivas en la plataforma</span></li><li><span>Acceso de por vida con actualizaciones, app sin conexión y certificado</span></li></ul></div>
+          <div class="p-card no"><h3>En contra</h3><ul><li><span>Aún pocas valoraciones (9) y ninguna reseña independiente</span></li><li><span>Datos que no cuadran: «+60 clases» en un apartado y 117 en otro</span></li><li><span>Promete ser «maestro repostero en 30 días» y usa un contador de urgencia</span></li><li><span>Clases con personajes con licencia: no los vendas sin permiso</span></li></ul></div>
         </div>
         <p class="rec-text">Recomendable con reservas para aprender repostería decorativa desde cero y con acompañamiento, ya sea para los tuyos, para un negocio casero o como base para enseñar. El temario es amplio y práctico, y el acompañamiento en vivo es su punto fuerte. Las reservas: promete demasiado en poco tiempo, mete prisa con un contador y, aunque está muy bien valorado en la plataforma, todavía tiene pocas valoraciones.</p>
       </div>
       <div class="sources" id="fuentes">
-        <h4>Fuentes consultadas</h4>
+        <h2>Fuentes consultadas</h2>
         <p class="src-note">Revisadas en Noviembre 2026. Las webs de afiliados no cuentan como reseñas independientes: solo usamos sus datos marcados como «según otras fuentes».</p>
         <ol><li><a href="https://go.hotmart.com/W108528336F" target="_blank" rel="sponsored noopener">Ficha del producto Cake Designer ↗</a> <small style="color:var(--muted)">(enlace de afiliado)</small><span class="stype">Plataforma de venta</span></li><li><a href="https://go.hotmart.com/W108528336F" target="_blank" rel="sponsored noopener">Página de pago y precio ↗</a> <small style="color:var(--muted)">(enlace de afiliado)</small><span class="stype">Plataforma de venta</span></li><li><span>Material oficial para afiliados de GP Marketing: temario, bonos y ofertas</span><span class="stype aff">Material para afiliados</span></li><li><a href="https://help.hotmart.com/es/article/360034552751/-como-ajustar-el-plazo-de-garantia-del-producto-que-he-creado-" target="_blank" rel="noopener nofollow">Plazos de garantía de la plataforma ↗</a><span class="stype">Normas oficiales</span></li></ol>
       </div>

@@ -8,144 +8,14 @@ Cursos y mentorías online · Revisados punto por punto
 
 # Antes de pagar una formación, *descubre cuál vale la pena.*
 
-Marketing, idiomas, programación, finanzas, diseño, oficios, bienestar… Analizamos **cursos y mentorías online**  revisando 20 puntos, del temario a la letra pequeña, y te decimos cuáles merecen tu tiempo y tu dinero.
-
-¿Qué quieres aprender?
+Analizamos **cursos y mentorías online** con 20 puntos, del temario a la letra pequeña, y te decimos cuáles merecen tu tiempo y tu dinero.
 
 [Ver formaciones analizadas](https://compratuformacion.com/#formaciones)
-[Encontrar un mentor](https://compratuformacion.com/#formaciones)
+[Proponer una formación](https://compratuformacion.com/#contacto)
 
-20 puntos revisados
-Opiniones verificadas
-Sin letra pequeña
-
-[Curso
-
-Trading
-
-### El Método Mikel Vázquez
-
-Curso · Wyckoff y VSA · Bitcoin
-Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/metodo-mikel-vazquez-opiniones/)[Curso
-
-Moda
-
-### Fashion Lab Business
-
-Curso · Crear una marca · 1.997 €
-Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/fashion-lab-business-opiniones/)[Curso
-
-Desarrollo personal
-
-### Programa de Riqueza Consciente
-
-Curso · Manifestación · 777 €
-Ver análisis completo →
-Análisis en curso](https://compratuformacion.com/formaciones/programa-riqueza-consciente-opiniones/)
-
-Curso
-
-Idiomas
-
-### Inglés para el trabajo
-
-10 semanas · B1 a B2
-
-Mentoría
-
-Marketing
-
-### Marca personal en LinkedIn
-
-4 sesiones 1:1
-
-Curso
-
-Programación
-
-### Python desde cero
-
-40 h · Proyectos reales
-
-[Herramienta
-
-Marketing en Instagram
-
-### Insta Leads
-
-Herramienta · Extensión de Chrome + formación
-Ver análisis completo →
-Analizada · 14/20 puntos](https://compratuformacion.com/formaciones/insta-leads-opiniones/)
-
-Curso
-
-Marketing
-
-### Publicidad en redes sociales
-
-6 semanas · Plantillas
-
-Mentoría
-
-Finanzas
-
-### Ordena tus finanzas personales
-
-4 sesiones 1:1
-
-Curso
-
-Diseño
-
-### Diseño UX/UI
-
-12 semanas · Portafolio
-
-[Curso
-
-Repostería
-
-### Cake Designer
-
-Curso · 228,69 € · 117 clases
-Ver análisis completo →
-Analizada · 15/19 puntos](https://compratuformacion.com/formaciones/cake-designer-opiniones/)
-
-Curso
-
-Fotografía
-
-### Fotografía con el móvil
-
-5 semanas · Retos
-
-Mentoría
-
-Negocios
-
-### Lanza tu negocio online
-
-Mentoría grupal · 8 semanas
-
-Curso
-
-Bienestar
-
-### Mindfulness y estrés
-
-4 semanas · 10 min al día
-
-Curso
-
-Música
-
-### Guitarra para principiantes
-
-Curso · 24 lecciones
-
-Ejemplos ilustrativos del catálogo
+20 puntos por análisis
+La nota no se paga
+Enlaces de afiliado avisados
 
 Formaciones analizadas
 

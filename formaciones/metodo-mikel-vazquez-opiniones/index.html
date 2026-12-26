@@ -21,9 +21,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="index.md" title="Versión en Markdown">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -280,8 +280,8 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .ck-head, .ck-row { display: grid; grid-template-columns: minmax(0, 1.2fr) 118px minmax(0, 1.4fr); gap: 16px; align-items: center; }
 .ck-head { padding: 0 16px 10px; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .ck-block { margin-top: 18px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface); }
-.ck-block h4 { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
-.ck-block h4 span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
+.ck-block :is(h2, h3, h4) { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
+.ck-block :is(h2, h3, h4) span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
 .ck-row { padding: 13px 16px; border-top: 1px solid var(--line); }
 .ck-row .pt { font-weight: 500; font-size: .95rem; }
 .ck-row .res { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 600; white-space: nowrap; }
@@ -297,7 +297,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 /* Experiencias y opinión */
 .rv-body { display: grid; gap: 28px; padding: 0 clamp(14px, 3vw, 32px) clamp(22px, 4vw, 40px); }
-.rv-body h4 { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
+.rv-body :is(h2, h3, h4) { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
 .exp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .exp { margin: 0; padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 12px; }
 .exp blockquote { margin: 0; font: italic 500 1.08rem/1.5 var(--font-display); }
@@ -323,7 +323,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .promo { display: grid; gap: 18px; padding: clamp(14px, 3vw, 32px); border-bottom: 1px solid var(--line); }
 .summary { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .p-card { padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; align-content: start; min-width: 0; }
-.p-card h4 { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
+.p-card :is(h2, h3, h4) { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
 .p-card p { color: #D7E0CF; font-size: .98rem; }
 .p-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: .92rem; color: var(--muted); }
 .p-card li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; }
@@ -342,7 +342,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .guarantee b { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(155,212,122,.18); color: var(--ok); font: 700 .8rem/1 var(--font-mono); }
 .pc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .videos-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; }
-.videos-head h4 { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
+.videos-head :is(h2, h3, h4) { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
 .vtag { font-size: .82rem; color: var(--muted); }
 .vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .vcard {
@@ -377,12 +377,12 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 .final { display: grid; gap: 16px; padding: clamp(18px, 3vw, 28px); border-radius: 20px; border: 1px solid var(--gold); background: linear-gradient(180deg, rgba(255,210,63,.07), transparent 50%), var(--surface); box-shadow: 0 0 50px -24px var(--glow); }
 .final-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
-.final-top h4 { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
+.final-top :is(h2, h3, h4) { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
 .final .pc2 .p-card { background: var(--bg-2); }
 .rec-text { font-size: 1.08rem; color: var(--ink); max-width: 70ch; }
 
 .sources { padding: 22px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; }
-.sources h4 { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
+.sources :is(h2, h3, h4) { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
 .src-note { font-size: .85rem; color: var(--muted); }
 .sources ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: .92rem; }
 .sources li a { color: var(--ink); text-decoration-color: rgba(255,210,63,.5); overflow-wrap: anywhere; }
@@ -747,8 +747,10 @@ a.f-card { text-decoration: none; color: inherit; }
   ]
 }
 </script>
+<link rel="stylesheet" href="../../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -764,14 +766,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../../formaciones/insta-leads-opiniones/"><span class="n">1</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../../formaciones/cake-designer-opiniones/"><span class="n">2</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../../formaciones/metodo-mikel-vazquez-opiniones/" aria-current="page"><span class="n">3</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../../formaciones/fashion-lab-business-opiniones/"><span class="n">4</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">5</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page">
+<main id="contenido" tabindex="-1" class="page">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol>
       <li><a href="../../">Inicio</a></li>
@@ -785,7 +787,7 @@ a.f-card { text-decoration: none; color: inherit; }
     <article class="review" id="analisis">
 
     <div class="rv-head has-media">
-      <figure class="rv-media"><span class="media-box" style="--img:url(../../img/metodo-mikel-vazquez.webp)"><img src="../../img/metodo-mikel-vazquez.webp" alt="Mano con un bolígrafo señalando un soporte en un gráfico de velas con volumen"></span><figcaption>Imagen ilustrativa: leer el precio y el volumen</figcaption></figure>
+      <figure class="rv-media"><span class="media-box" style="--img:url(../../img/metodo-mikel-vazquez.webp)"><img width="1200" height="678" src="../../img/metodo-mikel-vazquez.webp" alt="Mano con un bolígrafo señalando un soporte en un gráfico de velas con volumen"></span><figcaption>Imagen ilustrativa: leer el precio y el volumen</figcaption></figure>
       <div class="rv-info">
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="type curso">Curso</span><span class="eyebrow">Trading · Wyckoff y VSA</span></div>
         <h1>El Método Mikel Vázquez<span class="h1-sub">Opiniones y análisis en 20 puntos</span></h1>
@@ -810,22 +812,22 @@ a.f-card { text-decoration: none; color: inherit; }
     <div class="promo" id="resumen">
       <div class="summary">
         <div class="p-card"><span class="p-label">En 10 segundos</span><p>Una formación de trading que enseña a leer el mercado como lo hacen las grandes manos, con la lógica de Wyckoff y el análisis de volumen VSA: acumulación, distribución, trampas y falsas rupturas, hasta montar tu propio plan operativo. Usa Bitcoin y mercados volátiles como terreno de práctica.</p></div>
-        <div class="p-card yes"><h4>Es para ti si…</h4><ul><li><span>Ya operas, pero no entiendes por qué el precio se mueve como se mueve</span></li><li><span>Sospechas que muchas rupturas son trampas y quieres detectarlas</span></li><li><span>Quieres dejar de depender de indicadores y leer precio y volumen</span></li></ul></div>
-        <div class="p-card no"><h4>No es para ti si…</h4><ul><li><span>Buscas señales rápidas o «copiar y pegar» operaciones</span></li><li><span>Nunca has abierto un gráfico: no es de nivel de iniciación</span></li><li><span>Esperas ganancias garantizadas: ningún curso de trading las da</span></li></ul></div>
+        <div class="p-card yes"><h2>Es para ti si…</h2><ul><li><span>Ya operas, pero no entiendes por qué el precio se mueve como se mueve</span></li><li><span>Sospechas que muchas rupturas son trampas y quieres detectarlas</span></li><li><span>Quieres dejar de depender de indicadores y leer precio y volumen</span></li></ul></div>
+        <div class="p-card no"><h3>No es para ti si…</h3><ul><li><span>Buscas señales rápidas o «copiar y pegar» operaciones</span></li><li><span>Nunca has abierto un gráfico: no es de nivel de iniciación</span></li><li><span>Esperas ganancias garantizadas: ningún curso de trading las da</span></li></ul></div>
       </div>
       <div class="cta-inline"><a class="btn btn-gold" href="https://go.hotmart.com/K108564138F" target="_blank" rel="sponsored noopener">Ver El Método Mikel Vázquez</a><small>Enlace de afiliado · mismo precio para ti</small></div>
       <div class="offer" id="precio">
-        <div class="p-card inc"><h4>Qué enseña</h4><ul><li><span>Cómo se mueve el precio de Bitcoin y la diferencia entre el trader minorista y el profesional</span></li><li><span>Soportes y resistencias reales: zonas, no líneas</span></li><li><span>Acumulación y distribución con la lógica de Wyckoff</span></li><li><span>Lectura del volumen (VSA aplicado) y detección de manos fuertes</span></li><li><span>Trampas, falsas rupturas y operativa en rangos, markup y markdown</span></li><li><span>Invalidación de escenarios y construcción de un plan operativo</span></li><li><span>Enfoque: estructura + contexto + volumen + ejecución</span></li></ul></div>
+        <div class="p-card inc"><h2>Qué enseña</h2><ul><li><span>Cómo se mueve el precio de Bitcoin y la diferencia entre el trader minorista y el profesional</span></li><li><span>Soportes y resistencias reales: zonas, no líneas</span></li><li><span>Acumulación y distribución con la lógica de Wyckoff</span></li><li><span>Lectura del volumen (VSA aplicado) y detección de manos fuertes</span></li><li><span>Trampas, falsas rupturas y operativa en rangos, markup y markdown</span></li><li><span>Invalidación de escenarios y construcción de un plan operativo</span></li><li><span>Enfoque: estructura + contexto + volumen + ejecución</span></li></ul></div>
         <div class="p-card price-card"><span class="p-label">Precio y garantía</span><span class="price">108,90 €</span><p style="font-size:.9rem;color:var(--muted)">Precio que muestra la ficha de la plataforma. En su canal de YouTube el autor anuncia un <b style="color:var(--ink)">50 % de descuento con el código MIKEL</b>: introdúcelo en la página de pago y comprueba allí el importe final antes de confirmar.</p><div class="guarantee"><b>15d</b><span>15 días de garantía según la ficha de la plataforma (la página de ventas habla de 7). Te devuelven el dinero sin preguntas.</span></div></div>
       </div>
-      <div class="p-card temario" id="temario"><div class="videos-head"><h4>Temario completo</h4><span class="vtag">6 secciones · 33 lecciones de unos 10 min · según la página de ventas</span></div><p style="font-size:.92rem;color:var(--muted)">Progresión: fundamentos → estructura → Wyckoff → volumen → contexto → estrategias.</p><div class="tm"><details class="tm-sec" open><summary><span class="tm-n">1</span><span>Fundamentos del mercado y mentalidad</span><small>5 lecciones</small></summary><ol><li value="1">Bienvenida y estructura del curso</li><li value="2">Cómo se mueve realmente el precio de Bitcoin</li><li value="3">Por qué los indicadores no funcionan sin contexto</li><li value="4">Quiénes son las manos fuertes y por qué controlan el mercado</li><li value="5">Mentalidad del trader profesional vs trader minorista</li></ol></details><details class="tm-sec"><summary><span class="tm-n">2</span><span>Soportes, resistencias y estructura</span><small>6 lecciones</small></summary><ol><li value="6">Qué es un soporte y una resistencia real</li><li value="7">Líneas vs zonas: cómo trazar niveles correctamente</li><li value="8">Soportes y resistencias en diferentes temporalidades</li><li value="9">Zonas institucionales y áreas de interés profesional</li><li value="10">Errores comunes al identificar niveles</li><li value="11">Ejemplos prácticos de soportes y resistencias</li></ol></details><details class="tm-sec"><summary><span class="tm-n">3</span><span>Wyckoff y fases del mercado</span><small>6 lecciones</small></summary><ol><li value="12">La lógica de Wyckoff explicada de forma simple</li><li value="13">Fases del mercado: acumulación, markup, distribución, markdown</li><li value="14">Eventos clave de Wyckoff que debes conocer</li><li value="15">Cómo identificar la fase actual</li><li value="16">Casos reales de Wyckoff en gráficos históricos</li><li value="17">Cómo cambia el escenario según la fase del mercado</li></ol></details><details class="tm-sec"><summary><span class="tm-n">4</span><span>Volumen y VSA (Volume Spread Analysis)</span><small>6 lecciones</small></summary><ol><li value="18">Qué información aporta realmente el volumen</li><li value="19">Volumen bajo y volumen alto: interpretación correcta</li><li value="20">Clímax de volumen y absorción institucional</li><li value="21">Volumen en rupturas de soporte y resistencia</li><li value="22">Señales de fortaleza y debilidad (VSA aplicado)</li><li value="23">Ejemplos prácticos de volumen en Bitcoin</li></ol></details><details class="tm-sec"><summary><span class="tm-n">5</span><span>Manos fuertes y contexto del mercado</span><small>5 lecciones</small></summary><ol><li value="24">Cómo confirmar si hay manos fuertes en el mercado</li><li value="25">Escenarios cuando las manos fuertes están acumulando</li><li value="26">Escenarios cuando las manos fuertes están distribuyendo</li><li value="27">Falsas rupturas y trampas al trader minorista</li><li value="28">Cómo invalidar escenarios y adaptarse al mercado</li></ol></details><details class="tm-sec"><summary><span class="tm-n">6</span><span>Estrategias operativas completas</span><small>5 lecciones</small></summary><ol><li value="29">Estrategia con manos fuertes presentes (mercado fuerte)</li><li value="30">Estrategias en rangos y rupturas confirmadas</li><li value="31">Estrategia sin manos fuertes: mercado débil o lateral</li><li value="32">Estrategias cuando hay manos fuertes y hay un markup</li><li value="33">Estrategias cuando existen manos fuertes y hay un markdown</li></ol></details></div></div>
-      <a class="rel" href="../../articulos/metodo-wyckoff-historia/"><img src="../../img/articulos/metodo-wyckoff-historia/portada.webp" alt="" loading="lazy"><span><span class="k">Artículo relacionado</span><b>Del arroz de Osaka a Wall Street</b><span class="t">La historia de las velas japonesas y del método Wyckoff que enseña este curso.</span><span class="go">Leer el artículo →</span></span></a>
+      <div class="p-card temario" id="temario"><div class="videos-head"><h2>Temario completo</h2><span class="vtag">6 secciones · 33 lecciones de unos 10 min · según la página de ventas</span></div><p style="font-size:.92rem;color:var(--muted)">Progresión: fundamentos → estructura → Wyckoff → volumen → contexto → estrategias.</p><div class="tm"><details class="tm-sec" open><summary><span class="tm-n">1</span><span>Fundamentos del mercado y mentalidad</span><small>5 lecciones</small></summary><ol><li value="1">Bienvenida y estructura del curso</li><li value="2">Cómo se mueve realmente el precio de Bitcoin</li><li value="3">Por qué los indicadores no funcionan sin contexto</li><li value="4">Quiénes son las manos fuertes y por qué controlan el mercado</li><li value="5">Mentalidad del trader profesional vs trader minorista</li></ol></details><details class="tm-sec"><summary><span class="tm-n">2</span><span>Soportes, resistencias y estructura</span><small>6 lecciones</small></summary><ol><li value="6">Qué es un soporte y una resistencia real</li><li value="7">Líneas vs zonas: cómo trazar niveles correctamente</li><li value="8">Soportes y resistencias en diferentes temporalidades</li><li value="9">Zonas institucionales y áreas de interés profesional</li><li value="10">Errores comunes al identificar niveles</li><li value="11">Ejemplos prácticos de soportes y resistencias</li></ol></details><details class="tm-sec"><summary><span class="tm-n">3</span><span>Wyckoff y fases del mercado</span><small>6 lecciones</small></summary><ol><li value="12">La lógica de Wyckoff explicada de forma simple</li><li value="13">Fases del mercado: acumulación, markup, distribución, markdown</li><li value="14">Eventos clave de Wyckoff que debes conocer</li><li value="15">Cómo identificar la fase actual</li><li value="16">Casos reales de Wyckoff en gráficos históricos</li><li value="17">Cómo cambia el escenario según la fase del mercado</li></ol></details><details class="tm-sec"><summary><span class="tm-n">4</span><span>Volumen y VSA (Volume Spread Analysis)</span><small>6 lecciones</small></summary><ol><li value="18">Qué información aporta realmente el volumen</li><li value="19">Volumen bajo y volumen alto: interpretación correcta</li><li value="20">Clímax de volumen y absorción institucional</li><li value="21">Volumen en rupturas de soporte y resistencia</li><li value="22">Señales de fortaleza y debilidad (VSA aplicado)</li><li value="23">Ejemplos prácticos de volumen en Bitcoin</li></ol></details><details class="tm-sec"><summary><span class="tm-n">5</span><span>Manos fuertes y contexto del mercado</span><small>5 lecciones</small></summary><ol><li value="24">Cómo confirmar si hay manos fuertes en el mercado</li><li value="25">Escenarios cuando las manos fuertes están acumulando</li><li value="26">Escenarios cuando las manos fuertes están distribuyendo</li><li value="27">Falsas rupturas y trampas al trader minorista</li><li value="28">Cómo invalidar escenarios y adaptarse al mercado</li></ol></details><details class="tm-sec"><summary><span class="tm-n">6</span><span>Estrategias operativas completas</span><small>5 lecciones</small></summary><ol><li value="29">Estrategia con manos fuertes presentes (mercado fuerte)</li><li value="30">Estrategias en rangos y rupturas confirmadas</li><li value="31">Estrategia sin manos fuertes: mercado débil o lateral</li><li value="32">Estrategias cuando hay manos fuertes y hay un markup</li><li value="33">Estrategias cuando existen manos fuertes y hay un markdown</li></ol></details></div></div>
+      <a class="rel" href="../../articulos/metodo-wyckoff-historia/"><img width="1130" height="582" src="../../img/articulos/metodo-wyckoff-historia/portada.webp" alt="" loading="lazy"><span><span class="k">Artículo relacionado</span><b>Del arroz de Osaka a Wall Street</b><span class="t">La historia de las velas japonesas y del método Wyckoff que enseña este curso.</span><span class="go">Leer el artículo →</span></span></a>
       <div class="risk"><b class="ri">!</b><span><b style="color:var(--ink)">Aviso de riesgo.</b> El trading, y más con criptomonedas y apalancamiento, conlleva un riesgo alto de perder dinero. Esta ficha analiza una formación, no es asesoramiento financiero. Practica en demo y no arriesgues dinero que no puedas permitirte perder.</span></div>
     </div>
     <div class="checks" id="puntos">
       <span class="p-label" style="display:block;margin:0 0 6px 16px">El análisis completo: 20 puntos</span>
       <div class="ck-head"><span>Punto analizado</span><span>Resultado</span><span>Comentario</span></div>
-      <div class="ck-block"><h4>Antes de comprar<span>2/2 verificados</span></h4><div class="ck-row">
+      <div class="ck-block"><h3>Antes de comprar<span>2/2 verificados</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Temario completo visible antes de pagar</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">La página de ventas muestra el temario completo: 6 secciones y 33 lecciones con su título. Lo tienes más arriba.</span>
@@ -845,7 +847,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt"><b class="key" title="Punto clave">★</b> No promete ingresos ni resultados garantizados</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">La descripción dice que «no aprenderás a adivinar» y que no es para quien busca señales rápidas, pero el título habla de un método «para ganar en el trading». Pendiente de ver cómo lo plantea la página de ventas.</span>
-      </div></div><div class="ck-block"><h4>Condiciones de compra<span>2/2 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Condiciones de compra<span>2/2 verificados</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Garantía de devolución con plazo claro</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">15 días según la ficha de la plataforma; la página de ventas habla de una garantía incondicional de 7. En ventas a Europa, las normas de la plataforma fijan un mínimo de 15.</span>
@@ -861,7 +863,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Acceso inmediato tras el pago</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">Pendiente de verificar.</span>
-      </div></div><div class="ck-block"><h4>Contenido anunciado<span>2/2 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Contenido anunciado<span>2/2 verificados</span></h3><div class="ck-row">
         <span class="pt">Indica cuántas clases u horas incluye</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">33 lecciones de unos 10 minutos cada una, en 6 secciones: alrededor de 5 horas y media en total.</span>
@@ -877,7 +879,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Clase gratuita, vídeo de muestra o vista previa</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">No aparece en la ficha pública.</span>
-      </div></div><div class="ck-block"><h4>Soporte anunciado<span>0/0 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Soporte anunciado<span>0/0 verificados</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Ofrece soporte o acompañamiento para resolver dudas</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">Pendiente de verificar.</span>
@@ -889,7 +891,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Comunidad o sesiones en vivo</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">Pendiente de verificar si el curso incluye comunidad. El autor anuncia aparte un canal VIP de Telegram con operativa diaria, de pago y no incluido en el curso.</span>
-      </div></div><div class="ck-block"><h4>Después y reputación<span>0/1 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Después y reputación<span>0/1 verificados</span></h3><div class="ck-row">
         <span class="pt">Acceso de por vida o plazo claro</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">Pendiente de verificar.</span>
@@ -910,11 +912,11 @@ a.f-card { text-decoration: none; color: inherit; }
 
     <div class="rv-body">
       <div id="experiencias">
-        <h4>Experiencias de usuarios</h4>
+        <h2>Experiencias de usuarios</h2>
         <div class="empty"><span><b style="color:var(--ink)">¿Hiciste El Método Mikel Vázquez?</b> Cuéntanos tu experiencia, buena o mala. Todavía no hemos publicado ninguna: solo publicamos las de personas que comprobamos que hicieron la formación.</span><a class="btn btn-line" href="../../?motivo=experiencia#contacto" style="padding:11px 18px;font-size:.9rem">Contar mi experiencia</a></div>
       </div>
       <div id="opinion">
-        <h4>Mi opinión</h4>
+        <h2>Mi opinión</h2>
         <div class="opinion">
           <span class="av" aria-hidden="true">JC</span>
           <div class="txt">
@@ -924,17 +926,17 @@ a.f-card { text-decoration: none; color: inherit; }
       </div>
       <div class="final" id="veredicto">
         <div class="final-top">
-          <div><span class="p-label">Veredicto provisional</span><h4>Análisis en curso</h4></div>
+          <div><span class="p-label">Veredicto provisional</span><h2>Análisis en curso</h2></div>
           <span class="score"><b>6</b><span>/7 verificados</span></span>
         </div>
         <div class="pc2">
-          <div class="p-card yes"><h4>A favor</h4><ul><li><span>Temario serio: Wyckoff y VSA, no señales ni indicadores mágicos</span></li><li><span>Va a la raíz: entender por qué se mueve el precio</span></li><li><span>Termina en un plan operativo propio, con invalidación de escenarios</span></li><li><span>No vende atajos: avisa de que no es para quien busca señales rápidas</span></li><li><span>Autor activo: análisis diarios en YouTube y 50 % de descuento con el código MIKEL</span></li></ul></div>
-          <div class="p-card no"><h4>En contra</h4><ul><li><span>Canal reciente (desde julio de 2025) y sin resultados verificables como trader</span></li><li><span>Garantía con dos plazos distintos: 15 días en la plataforma, 7 en la página de ventas</span></li><li><span>Una sola valoración en la plataforma, de 2 sobre 5</span></li><li><span>El título promete «ganar en el trading», algo que nadie puede garantizar</span></li></ul></div>
+          <div class="p-card yes"><h3>A favor</h3><ul><li><span>Temario serio: Wyckoff y VSA, no señales ni indicadores mágicos</span></li><li><span>Va a la raíz: entender por qué se mueve el precio</span></li><li><span>Termina en un plan operativo propio, con invalidación de escenarios</span></li><li><span>No vende atajos: avisa de que no es para quien busca señales rápidas</span></li><li><span>Autor activo: análisis diarios en YouTube y 50 % de descuento con el código MIKEL</span></li></ul></div>
+          <div class="p-card no"><h3>En contra</h3><ul><li><span>Canal reciente (desde julio de 2025) y sin resultados verificables como trader</span></li><li><span>Garantía con dos plazos distintos: 15 días en la plataforma, 7 en la página de ventas</span></li><li><span>Una sola valoración en la plataforma, de 2 sobre 5</span></li><li><span>El título promete «ganar en el trading», algo que nadie puede garantizar</span></li></ul></div>
         </div>
         <p class="rec-text">Un temario con buen enfoque para traders que ya operan y quieren leer el mercado con Wyckoff y VSA, con un autor activo en YouTube y un 50 % de descuento con el código MIKEL. Aún hay demasiadas incógnitas para darle una nota cerrada: 13 de los 20 puntos están pendientes y en la plataforma solo tiene una valoración, de 2 sobre 5. Si te interesa, revisa bien la página de ventas y apóyate en la garantía.</p>
       </div>
       <div class="sources" id="fuentes">
-        <h4>Fuentes consultadas</h4>
+        <h2>Fuentes consultadas</h2>
         <p class="src-note">Revisadas en Noviembre 2026. Las webs de afiliados no cuentan como reseñas independientes.</p>
         <ol><li><a href="https://go.hotmart.com/K108564138F?dp=1" target="_blank" rel="sponsored noopener">Ficha del producto en la plataforma ↗</a> <small style="color:var(--muted)">(enlace de afiliado)</small><span class="stype">Plataforma de venta</span></li><li><a href="https://go.hotmart.com/K108564138F" target="_blank" rel="sponsored noopener">Página de ventas de la formación ↗</a> <small style="color:var(--muted)">(enlace de afiliado)</small><span class="stype">Página de ventas</span></li><li><a href="https://www.youtube.com/@analisisdiariobitcoin" target="_blank" rel="noopener nofollow">Canal de YouTube «Análisis Diario Bitcoin» del autor ↗</a><span class="stype">Oficial</span></li><li><span>Búsqueda de reseñas independientes sobre la formación: sin resultados</span><span class="stype">Búsqueda propia</span></li><li><a href="https://help.hotmart.com/es/article/360034552751/-como-ajustar-el-plazo-de-garantia-del-producto-que-he-creado-" target="_blank" rel="noopener nofollow">Plazos de garantía de la plataforma ↗</a><span class="stype">Normas oficiales</span></li></ol>
       </div>

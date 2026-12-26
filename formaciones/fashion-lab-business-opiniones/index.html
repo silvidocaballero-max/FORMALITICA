@@ -21,9 +21,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="index.md" title="Versión en Markdown">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<meta name="theme-color" content="#0D1810">
+<link rel="preload" href="../../fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* =========================================================
    FORMALÍTICA · Pantalla de inicio (v3)
@@ -280,8 +280,8 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .ck-head, .ck-row { display: grid; grid-template-columns: minmax(0, 1.2fr) 118px minmax(0, 1.4fr); gap: 16px; align-items: center; }
 .ck-head { padding: 0 16px 10px; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .ck-block { margin-top: 18px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--surface); }
-.ck-block h4 { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
-.ck-block h4 span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
+.ck-block :is(h2, h3, h4) { margin: 0; padding: 12px 16px; font: 600 .82rem/1.2 var(--font-body); letter-spacing: .04em; color: var(--sage); background: var(--surface-3); display: flex; justify-content: space-between; gap: 10px; }
+.ck-block :is(h2, h3, h4) span { font-family: var(--font-mono); font-weight: 500; color: var(--muted); }
 .ck-row { padding: 13px 16px; border-top: 1px solid var(--line); }
 .ck-row .pt { font-weight: 500; font-size: .95rem; }
 .ck-row .res { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 600; white-space: nowrap; }
@@ -297,7 +297,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 /* Experiencias y opinión */
 .rv-body { display: grid; gap: 28px; padding: 0 clamp(14px, 3vw, 32px) clamp(22px, 4vw, 40px); }
-.rv-body h4 { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
+.rv-body :is(h2, h3, h4) { font: 500 1.9rem/1.1 var(--font-display); margin: 0 0 16px; }
 .exp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .exp { margin: 0; padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 12px; }
 .exp blockquote { margin: 0; font: italic 500 1.08rem/1.5 var(--font-display); }
@@ -323,7 +323,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .promo { display: grid; gap: 18px; padding: clamp(14px, 3vw, 32px); border-bottom: 1px solid var(--line); }
 .summary { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
 .p-card { padding: 20px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; align-content: start; min-width: 0; }
-.p-card h4 { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
+.p-card :is(h2, h3, h4) { margin: 0; font: 500 1.3rem/1.15 var(--font-display); }
 .p-card p { color: #D7E0CF; font-size: .98rem; }
 .p-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: .92rem; color: var(--muted); }
 .p-card li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; }
@@ -342,7 +342,7 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 .guarantee b { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(155,212,122,.18); color: var(--ok); font: 700 .8rem/1 var(--font-mono); }
 .pc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .videos-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; }
-.videos-head h4 { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
+.videos-head :is(h2, h3, h4) { margin: 0; font: 500 1.6rem/1.1 var(--font-display); }
 .vtag { font-size: .82rem; color: var(--muted); }
 .vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .vcard {
@@ -377,12 +377,12 @@ section { padding-block: clamp(72px, 9vw, 120px); }
 
 .final { display: grid; gap: 16px; padding: clamp(18px, 3vw, 28px); border-radius: 20px; border: 1px solid var(--gold); background: linear-gradient(180deg, rgba(255,210,63,.07), transparent 50%), var(--surface); box-shadow: 0 0 50px -24px var(--glow); }
 .final-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
-.final-top h4 { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
+.final-top :is(h2, h3, h4) { margin: 8px 0 0; font: italic 500 clamp(1.8rem, 3.6vw, 2.5rem)/1.05 var(--font-display); color: var(--gold); text-shadow: 0 0 20px rgba(255,210,63,.3); }
 .final .pc2 .p-card { background: var(--bg-2); }
 .rec-text { font-size: 1.08rem; color: var(--ink); max-width: 70ch; }
 
 .sources { padding: 22px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 10px; }
-.sources h4 { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
+.sources :is(h2, h3, h4) { margin: 0 !important; font: 500 1.5rem/1.1 var(--font-display) !important; }
 .src-note { font-size: .85rem; color: var(--muted); }
 .sources ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; font-size: .92rem; }
 .sources li a { color: var(--ink); text-decoration-color: rgba(255,210,63,.5); overflow-wrap: anywhere; }
@@ -754,8 +754,10 @@ a.f-card { text-decoration: none; color: inherit; }
   ]
 }
 </script>
+<link rel="stylesheet" href="../../css/mejoras.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <script>document.addEventListener("click",e=>{document.querySelectorAll(".nav-arts[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});</script>
 <script>document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.style.visibility="hidden"},true);</script>
 <nav class="nav" aria-label="Principal">
@@ -771,14 +773,14 @@ a.f-card { text-decoration: none; color: inherit; }
     <ul class="nav-links">
       <li class="has-menu"><details class="nav-arts nav-forms"><summary>Formaciones</summary><div class="menu"><a href="../../formaciones/insta-leads-opiniones/"><span class="n">1</span><span class="t"><small>Marketing en Instagram · 14/20</small>Insta Leads</span></a><a href="../../formaciones/cake-designer-opiniones/"><span class="n">2</span><span class="t"><small>Repostería · 15/19</small>Cake Designer</span></a><a href="../../formaciones/metodo-mikel-vazquez-opiniones/"><span class="n">3</span><span class="t"><small>Trading · Análisis en curso</small>El Método Mikel Vázquez</span></a><a href="../../formaciones/fashion-lab-business-opiniones/" aria-current="page"><span class="n">4</span><span class="t"><small>Moda · Análisis en curso</small>Fashion Lab Business</span></a><a href="../../formaciones/programa-riqueza-consciente-opiniones/"><span class="n">5</span><span class="t"><small>Desarrollo personal · Análisis en curso</small>Programa de Riqueza Consciente</span></a><a class="all" href="../../#formaciones">Ver todas las formaciones →</a></div></details></li>
       <li class="has-menu"><details class="nav-arts"><summary>Artículos</summary><div class="menu"><a href="../../articulos/metodo-wyckoff-historia/"><small>Historia · Trading</small>Del arroz de Osaka a Wall Street</a><a href="../../articulos/de-filipides-a-la-ia/"><small>Historia · Comunicación</small>De Filípides a la IA</a><a class="all" href="../../articulos/">Ver todos los artículos →</a></div></details></li>
-      <li><a href="../../#formaciones" data-goto="mentoria">Mentorías</a></li>
+      <li><a href="../../herramientas/tradesize-pro/">Calculadora</a></li>
       
       <li><a href="../../#comparativas">Comparativas</a></li>
     </ul>
     <a class="btn btn-gold" href="../../#formaciones">Explorar</a>
   </div>
 </nav>
-<main class="page">
+<main id="contenido" tabindex="-1" class="page">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><ol>
       <li><a href="../../">Inicio</a></li>
@@ -792,7 +794,7 @@ a.f-card { text-decoration: none; color: inherit; }
     <article class="review" id="analisis">
 
     <div class="rv-head has-media">
-      <figure class="rv-media"><span class="media-box light" style="--img:url(../../img/fashion-lab-business.webp)"><img src="../../img/fashion-lab-business.webp" alt="Portada de Fashion Lab Business: Tamara Press revisa una chaqueta en su taller"></span><figcaption>Imagen oficial del producto</figcaption></figure>
+      <figure class="rv-media"><span class="media-box light" style="--img:url(../../img/fashion-lab-business.webp)"><img width="1200" height="675" src="../../img/fashion-lab-business.webp" alt="Portada de Fashion Lab Business: Tamara Press revisa una chaqueta en su taller"></span><figcaption>Imagen oficial del producto</figcaption></figure>
       <div class="rv-info">
         <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="type curso">Curso</span><span class="eyebrow">Moda · Crear una marca</span></div>
         <h1>Fashion Lab Business<span class="h1-sub">Opiniones y análisis en 20 puntos</span></h1>
@@ -817,19 +819,19 @@ a.f-card { text-decoration: none; color: inherit; }
     <div class="promo" id="resumen">
       <div class="summary">
         <div class="p-card"><span class="p-label">En 10 segundos</span><p>Un curso online de Tamara Press, diseñadora y directora de la escuela Mon Atelier, para convertir lo que sabes de diseño o confección en una marca de moda: identidad de marca, producto, precios, redes sociales y la parte legal y fiscal. Cuesta 1.997 € y tiene 15 días de garantía.</p></div>
-        <div class="p-card yes"><h4>Es para ti si…</h4><ul><li><span>Ya diseñas o confeccionas y quieres lanzar tu propia marca</span></li><li><span>Coses por encargo y quieres profesionalizarte</span></li><li><span>Te falta la parte de negocio: precios, marketing, fiscalidad y registro de marca</span></li></ul></div>
-        <div class="p-card no"><h4>No es para ti si…</h4><ul><li><span>Quieres aprender a coser o a patronar desde cero</span></li><li><span>Buscas un curso barato para probar: 1.997 € es una inversión seria</span></li><li><span>Esperas ingresos garantizados en un plazo fijo</span></li></ul></div>
+        <div class="p-card yes"><h2>Es para ti si…</h2><ul><li><span>Ya diseñas o confeccionas y quieres lanzar tu propia marca</span></li><li><span>Coses por encargo y quieres profesionalizarte</span></li><li><span>Te falta la parte de negocio: precios, marketing, fiscalidad y registro de marca</span></li></ul></div>
+        <div class="p-card no"><h3>No es para ti si…</h3><ul><li><span>Quieres aprender a coser o a patronar desde cero</span></li><li><span>Buscas un curso barato para probar: 1.997 € es una inversión seria</span></li><li><span>Esperas ingresos garantizados en un plazo fijo</span></li></ul></div>
       </div>
       <div class="cta-inline"><a class="btn btn-gold" href="https://go.hotmart.com/E108615197G" target="_blank" rel="sponsored noopener">Ver Fashion Lab Business</a><small>Enlace de afiliado · mismo precio para ti</small></div>
       <div class="offer" id="precio">
-        <div class="p-card inc"><h4>Qué incluye</h4><ul><li><span><b>Preformación:</b> bienvenida y presentación del programa</span></li><li><span><b>Mentalidad</b> empresarial y objetivos</span></li><li><span><b>Nueva identidad</b> como creadora de marca y plan de negocio</span></li><li><span><b>ADN de marca:</b> misión, cliente ideal, storytelling y Brand DNA Canvas</span></li><li><span><b>Producto inteligente:</b> producto mínimo viable, minicolecciones y drops</span></li><li><span><b>Monetización:</b> fuentes de ingresos, precios y ventas digitales</span></li><li><span><b>Marketing y branding</b> estratégico</span></li><li><span><b>Redes sociales:</b> planificación, reels, ventas y colaboraciones</span></li><li><span><b>Fiscalidad y registro de marca</b> en la OEPM</span></li><li><span><b>Edición de vídeo</b> con CapCut</span></li><li><span><b>Extra:</b> concepto de colección</span></li><li><span><b>Extra:</b> patronaje básico</span></li></ul><p style="font-size:.85rem;color:var(--muted);margin-top:10px">Bloques del temario según una web externa: 49 lecciones en total.</p></div>
+        <div class="p-card inc"><h2>Qué incluye</h2><ul><li><span><b>Preformación:</b> bienvenida y presentación del programa</span></li><li><span><b>Mentalidad</b> empresarial y objetivos</span></li><li><span><b>Nueva identidad</b> como creadora de marca y plan de negocio</span></li><li><span><b>ADN de marca:</b> misión, cliente ideal, storytelling y Brand DNA Canvas</span></li><li><span><b>Producto inteligente:</b> producto mínimo viable, minicolecciones y drops</span></li><li><span><b>Monetización:</b> fuentes de ingresos, precios y ventas digitales</span></li><li><span><b>Marketing y branding</b> estratégico</span></li><li><span><b>Redes sociales:</b> planificación, reels, ventas y colaboraciones</span></li><li><span><b>Fiscalidad y registro de marca</b> en la OEPM</span></li><li><span><b>Edición de vídeo</b> con CapCut</span></li><li><span><b>Extra:</b> concepto de colección</span></li><li><span><b>Extra:</b> patronaje básico</span></li></ul><p style="font-size:.85rem;color:var(--muted);margin-top:10px">Bloques del temario según una web externa: 49 lecciones en total.</p></div>
         <div class="p-card price-card"><span class="p-label">Precio y garantía</span><span class="price">1.997,00 €</span><p style="font-size:.9rem;color:var(--muted)">Precio que muestra la ficha de la plataforma desde España (30/11/2026). Puede variar según el país y los impuestos: comprueba el importe final en la página de pago.</p><div class="guarantee"><b>15d</b><span>15 días de garantía según la ficha de la plataforma. Dentro de ese plazo puedes pedir el reembolso total.</span></div></div>
       </div>
     </div>
     <div class="checks" id="puntos">
       <span class="p-label" style="display:block;margin:0 0 6px 16px">El análisis completo: 20 puntos</span>
       <div class="ck-head"><span>Punto analizado</span><span>Resultado</span><span>Comentario</span></div>
-      <div class="ck-block"><h4>Antes de comprar<span>3/4 verificados</span></h4><div class="ck-row">
+      <div class="ck-block"><h3>Antes de comprar<span>3/4 verificados</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Temario completo visible antes de pagar</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">La ficha oficial resume las áreas que trabaja. El desglose completo (49 lecciones en 12 bloques) lo recoge una web externa; falta confirmar que coincide con el curso actual.</span>
@@ -849,7 +851,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt"><b class="key" title="Punto clave">★</b> No promete ingresos ni resultados garantizados</span>
         <span class="res bad"><i class="mark bad" aria-hidden="true">✕</i>No cumple</span>
         <span class="nt">No da cifras de ganancias, pero sí un plazo: «empezar a generar ingresos en menos de 180 días». Hay que leerlo como un objetivo, no como un resultado asegurado.</span>
-      </div></div><div class="ck-block"><h4>Condiciones de compra<span>3/3 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Condiciones de compra<span>3/3 verificados</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Garantía de devolución con plazo claro</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">15 días según la ficha de la plataforma.</span>
@@ -865,7 +867,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Acceso inmediato tras el pago</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Según la plataforma, al comprar recibes por correo electrónico las instrucciones de acceso.</span>
-      </div></div><div class="ck-block"><h4>Contenido anunciado<span>3/3 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Contenido anunciado<span>3/3 verificados</span></h3><div class="ck-row">
         <span class="pt">Indica cuántas clases u horas incluye</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">49 lecciones según el análisis externo. No hemos encontrado la duración total en horas.</span>
@@ -881,7 +883,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Clase gratuita, vídeo de muestra o vista previa</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">La autora tiene en YouTube un <a href="https://www.youtube.com/watch?v=2vnv-wEUWZU" target="_blank" rel="noopener nofollow">vídeo sobre crear una marca de moda</a> y una <a href="https://www.youtube.com/watch?v=kWqBuQhivko" target="_blank" rel="noopener nofollow">masterclass gratuita</a> con el mismo enfoque.</span>
-      </div></div><div class="ck-block"><h4>Soporte anunciado<span>3/3 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Soporte anunciado<span>3/3 verificados</span></h3><div class="ck-row">
         <span class="pt"><b class="key" title="Punto clave">★</b> Ofrece soporte o acompañamiento para resolver dudas</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Incluye acompañamiento: el vídeo de presentación menciona una comunidad privada durante dos meses, y una alumna destaca «un acompañamiento por parte de Tamara increíble».</span>
@@ -893,7 +895,7 @@ a.f-card { text-decoration: none; color: inherit; }
         <span class="pt">Comunidad o sesiones en vivo</span>
         <span class="res ok"><i class="mark ok" aria-hidden="true">✓</i>Cumple</span>
         <span class="nt">Comunidad privada para preguntar dudas y compartir avances con otras alumnas durante los dos primeros meses tras la compra, según el vídeo de presentación.</span>
-      </div></div><div class="ck-block"><h4>Después y reputación<span>1/2 verificados</span></h4><div class="ck-row">
+      </div></div><div class="ck-block"><h3>Después y reputación<span>1/2 verificados</span></h3><div class="ck-row">
         <span class="pt">Acceso de por vida o plazo claro</span>
         <span class="res pend"><i class="mark pend" aria-hidden="true">◷</i>Pendiente</span>
         <span class="nt">Pendiente de verificar.</span>
@@ -914,11 +916,11 @@ a.f-card { text-decoration: none; color: inherit; }
 
     <div class="rv-body">
       <div id="experiencias">
-        <h4>Experiencias de usuarios</h4>
+        <h2>Experiencias de usuarios</h2>
         <div class="empty"><span><b style="color:var(--ink)">¿Hiciste Fashion Lab Business?</b> Cuéntanos tu experiencia, buena o mala. Todavía no hemos publicado ninguna: solo publicamos las de personas que comprobamos que hicieron la formación.</span><a class="btn btn-line" href="../../?motivo=experiencia#contacto" style="padding:11px 18px;font-size:.9rem">Contar mi experiencia</a></div>
       </div>
       <div id="opinion">
-        <h4>Mi opinión</h4>
+        <h2>Mi opinión</h2>
         <div class="opinion">
           <span class="av" aria-hidden="true">JC</span>
           <div class="txt">
@@ -928,21 +930,21 @@ a.f-card { text-decoration: none; color: inherit; }
       </div>
       <div class="final" id="veredicto">
         <div class="final-top">
-          <div><span class="p-label">Veredicto provisional</span><h4>Análisis en curso</h4></div>
+          <div><span class="p-label">Veredicto provisional</span><h2>Análisis en curso</h2></div>
           <span class="score"><b>13</b><span>/15 verificados</span></span>
         </div>
         <div class="pc2">
-          <div class="p-card yes"><h4>A favor</h4><ul><li><span>Autora con trayectoria real en el sector: diseñadora y directora de su propia escuela de moda</span></li><li><span>Temario centrado en lo que suele faltar: marca, producto, precios, ventas y redes</span></li><li><span>Incluye fiscalidad y registro de marca en España</span></li><li><span>Ejercicios prácticos y vídeos gratuitos de la autora para conocer su enfoque</span></li><li><span>15 días de garantía con reembolso total</span></li></ul></div>
-          <div class="p-card no"><h4>En contra</h4><ul><li><span>Precio alto: 1.997 €</span></li><li><span>Todavía pocas valoraciones (3), aunque buenas: 4,3 sobre 5</span></li><li><span>Promete ingresos en menos de 180 días: es un objetivo, no una garantía</span></li><li><span>Falta confirmar la duración, el plazo de acceso y el certificado</span></li></ul></div>
+          <div class="p-card yes"><h3>A favor</h3><ul><li><span>Autora con trayectoria real en el sector: diseñadora y directora de su propia escuela de moda</span></li><li><span>Temario centrado en lo que suele faltar: marca, producto, precios, ventas y redes</span></li><li><span>Incluye fiscalidad y registro de marca en España</span></li><li><span>Ejercicios prácticos y vídeos gratuitos de la autora para conocer su enfoque</span></li><li><span>15 días de garantía con reembolso total</span></li></ul></div>
+          <div class="p-card no"><h3>En contra</h3><ul><li><span>Precio alto: 1.997 €</span></li><li><span>Todavía pocas valoraciones (3), aunque buenas: 4,3 sobre 5</span></li><li><span>Promete ingresos en menos de 180 días: es un objetivo, no una garantía</span></li><li><span>Falta confirmar la duración, el plazo de acceso y el certificado</span></li></ul></div>
         </div>
         <p class="rec-text">Una formación muy enfocada a la parte de negocio de la moda, de la mano de una autora con trayectoria en el sector. Es una buena opción si ya sabes crear prendas y quieres convertirlo en una marca. Quedan 5 de los 20 puntos por confirmar, así que aún no le damos nota cerrada. Si te interesa, aprovecha los 15 días de garantía para ver las primeras clases.</p>
       </div>
       <div id="video" style="margin-top:28px">
-        <h4>Vídeo de presentación</h4>
+        <h2>Vídeo de presentación</h2>
         <div class="video-ph"><p style="margin:0;color:var(--ink)">Aquí irá el vídeo de presentación cuando confirmemos cuál es el oficial.</p><p style="margin:0;color:var(--muted);font-size:.9rem">Mientras tanto, puedes ver a la autora en YouTube: <a href="https://www.youtube.com/watch?v=2vnv-wEUWZU" target="_blank" rel="noopener nofollow">«Crea tu marca de moda y vive de ella sin asumir riesgos económicos»</a> y <a href="https://www.youtube.com/watch?v=kWqBuQhivko" target="_blank" rel="noopener nofollow">«Masterclass con Tamara Press · Fashion is a Business»</a>.</p></div>
       </div>
       <div class="sources" id="fuentes">
-        <h4>Fuentes consultadas</h4>
+        <h2>Fuentes consultadas</h2>
         <p class="src-note">Revisadas en Noviembre 2026. Las webs de afiliados no cuentan como reseñas independientes.</p>
         <ol><li><a href="https://go.hotmart.com/E108615197G" target="_blank" rel="sponsored noopener">Ficha del producto en la plataforma ↗</a> <small style="color:var(--muted)">(enlace de afiliado)</small><span class="stype">Plataforma de venta</span></li><li><a href="https://hotmart.com/es/marketplace/especialista/hagsxd-tamara-9edm3/2LPCD0IZ9J" target="_blank" rel="noopener nofollow">Perfil de Tamara Press en la plataforma ↗</a><span class="stype">Oficial</span></li><li><a href="https://monateliermadridcentro.com/tamara-press/" target="_blank" rel="noopener nofollow">Biografía de Tamara Press en Mon Atelier ↗</a><span class="stype">Oficial</span></li><li><a href="https://fashionlab.academy/" target="_blank" rel="noopener nofollow">Web de Fashion Lab ↗</a><span class="stype">Oficial</span></li><li><a href="https://campusfp.es/noticias/tamara-press-experiencia-internacional-al-servicio-del-talento-joven-campusfp/" target="_blank" rel="noopener nofollow">Publicación de CampusFP sobre la autora ↗</a><span class="stype">Externa</span></li><li><a href="https://okdiario.com/cool/actualidad/tamara-press-mis-trajes-chulapa-inspiran-sara-montiel-o-concha-velasco-pero-toque-ronovado-19440983/" target="_blank" rel="noopener nofollow">Reportaje de OKDiario sobre la autora ↗</a><span class="stype">Externa</span></li></ol>
       </div>
