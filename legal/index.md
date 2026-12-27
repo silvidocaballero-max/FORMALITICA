@@ -42,7 +42,7 @@ El tiempo necesario para atender tu mensaje y, como máximo, 12 meses después. 
 
 ##### Quién más puede acceder
 
-Los proveedores que usamos para funcionar: Hostinger International Ltd., que aloja la web y el correo del dominio y recibe los mensajes del formulario de contacto, y Google (Gmail), donde los leemos y respondemos. Google puede tratar datos fuera del Espacio Económico Europeo y aplica las garantías previstas en el RGPD. Las tipografías se sirven desde esta misma web, sin pasar por Google.
+Los proveedores que usamos para funcionar: GitHub, Inc. (GitHub Pages), que aloja la web y registra la dirección IP de quien la visita por motivos de seguridad; Hostinger International Ltd., que gestiona el dominio y su correo, donde llegan los mensajes que nos envías; y Google (Gmail), donde los leemos y respondemos. GitHub y Google pueden tratar datos fuera del Espacio Económico Europeo y aplican las garantías previstas en el RGPD. Las tipografías se sirven desde esta misma web, sin pasar por Google.
 
 ##### Tus derechos
 
